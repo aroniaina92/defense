@@ -1,0 +1,29 @@
+component,unit,coastal_lower,coastal_higher,inland,row_type
+Socio-Demographic Profile (p < 0.001),index (0-1),0.21,0.24,0.4,group
+Dependency ratio,ratio,1.24,1.71,1.87,
+Female-headed household,%,22,35,47,
+Head without schooling,%,31,17,56,
+Livelihood Strategies (p = 0.030),index (0-1),0.44,0.51,0.5,group
+Number of income sources,number of sources,1.5,1.47,1.17,
+Dependence on fishing,%,39,53,0,
+Livelihood coping strategies,of 8,0.72,0.92,2.39,
+Social Networks (p = 0.723),index (0-1),0.52,0.58,0.56,group
+No association membership,%,60,56,47,
+No source of loans,%,9,6,27,
+Community cohesion,0-4,2.4,1.72,2.84,
+Influence in community decisions,0-4,1.57,0.62,0.74,
+No contact with authorities,%,92,84,95,
+Health (p = 0.204),index (0-1),0.08,0.14,0.01,group
+Members feeling ill,%,11,18,1,
+Days sick,days,0.71,1.37,0.14,
+Food (p = 0.386),index (0-1),0.41,0.42,0.48,group
+Food insecurity,0-27,9.36,10.15,9.87,
+Food-related coping,days,32.85,33.12,37.22,
+Dietary diversity,of 12 groups,3.6,3.61,2.84,
+Water (p = 0.407),index (0-1),0.48,0.59,0.41,group
+Unimproved drinking source,%,60,71,57,
+Time to water source,min,7.76,9.55,10.15,
+No water treatment,0-1,0.69,0.88,0.47,
+Natural Disasters and Climate Variability (p = 0.164),index (0-1),0.66,0.66,0.37,group
+Frequency of climate disturbances,0-4,2.07,2.06,0.79,
+Intensity of climate disturbances,0-3,2.05,2.06,1.47,

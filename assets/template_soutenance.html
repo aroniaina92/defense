@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="$lang$">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>$pagetitle$</title>
+<!-- Gabarit pandoc de la présentation. Le contenu des diapositives vient de soutenance.Rmd ($$body$$). -->
+<link rel="stylesheet" href="assets/deck.css">
+<link rel="stylesheet" href="assets/soutenance.css">
+$for(header-includes)$
+$header-includes$
+$endfor$
+</head>
+<body>
+<div id="app">
+  <div id="viewport">
+    <div id="stage">
+$body$
+    </div><!-- stage -->
+    <div id="overview" hidden></div>
+    <div id="lb" hidden><img alt=""><span>Échap ou clic pour fermer</span></div>
+  </div>
+
+  <div id="bar">
+    <div id="progress"></div>
+    <button class="bbtn" id="b-prev" aria-label="Diapositive précédente">←</button>
+    <span id="count"></span>
+    <button class="bbtn" id="b-next" aria-label="Diapositive suivante">→</button>
+    <span id="stitle"></span>
+    <span id="clock" title="Temps écoulé (cliquer pour démarrer / mettre en pause)">00:00</span>
+    <button class="bbtn" id="b-timer" aria-pressed="false"><span class="lbl">Chrono</span><kbd>T</kbd></button>
+    <button class="bbtn" id="b-notes" aria-pressed="false"><span class="lbl">Notes orateur</span><kbd>N</kbd></button>
+    <button class="bbtn" id="b-over" aria-pressed="false"><span class="lbl">Vue d'ensemble</span><kbd>O</kbd></button>
+    <button class="bbtn" id="b-guide"><span class="lbl">Guide de l'orateur</span><kbd>G</kbd></button>
+    <button class="bbtn" id="b-print" hidden><span class="lbl">PDF</span><kbd>P</kbd></button>
+    <button class="bbtn" id="b-fs"><span class="lbl">Plein écran</span><kbd>F</kbd></button>
+    <button class="bbtn" id="b-help" aria-label="Raccourcis clavier">?</button>
+    <div id="help" hidden>
+      <div><kbd>→</kbd><kbd>Espace</kbd>suivant (révèle les éléments pas à pas)</div>
+      <div><kbd>←</kbd>précédent · <kbd>Début</kbd><kbd>Fin</kbd></div>
+      <div><kbd>N</kbd>notes orateur · <kbd>B</kbd>discours / points clés</div>
+      <div><kbd>T</kbd>chrono · <kbd>O</kbd>vue d'ensemble · <kbd>F</kbd>plein écran</div>
+      <div><kbd>G</kbd>guide de l'orateur imprimable</div>
+    </div>
+  </div>
+
+  <div id="notes" aria-label="Notes de l'orateur">
+    <div class="inner">
+      <div class="text">
+        <div class="tabs">
+          <button class="bbtn" id="t-speech" aria-pressed="true">Discours complet</button>
+          <button class="bbtn" id="t-bullets" aria-pressed="false">Points clés</button>
+          <span style="flex:1"></span>
+          <button class="bbtn fs-up" id="t-smaller" aria-label="Réduire le texte">A−</button>
+          <button class="bbtn fs-up" id="t-bigger" aria-label="Agrandir le texte">A+</button>
+        </div>
+        <div id="speech"></div>
+        <ul id="bullets" hidden></ul>
+      </div>
+      <div class="side">
+        <div>Temps sur cette diapo<div class="big" id="slide-clock">0:00</div></div>
+        <div>Cible : <span id="target"></span></div>
+        <div class="pace"><i id="pace"></i></div>
+        <div>Total prévu à la fin de cette diapo : <span id="cum"></span></div>
+        <div>Suivante<div id="next-prev"></div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div id="guide"></div>
+<script src="assets/deck.js"></script>
+<script src="assets/soutenance.js"></script>
+</body>
+</html>

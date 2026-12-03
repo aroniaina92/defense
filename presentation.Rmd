@@ -1,0 +1,864 @@
+---
+title: "Thèse Baie de Ranobe"
+lang: fr
+params:
+  # "csv"   : les tableaux 3.2 et 4.2 sont générés à partir des fichiers de data/ (modifiables)
+  # "image" : les tableaux sont affichés comme images extraites du manuscrit (figures/manuscrit/)
+  tableaux: "csv"
+output:
+  html_document:
+    template: assets/template.html
+    self_contained: true
+    theme: null
+    highlight: null
+    mathjax: null
+    section_divs: false
+---
+
+<!--
+=====================================================================
+ PRÉSENTATION DE THÈSE · BAIE DE RANOBE
+ Comment modifier :
+  - Le TEXTE des diapositives se modifie directement ci-dessous (Markdown).
+  - Le DISCOURS et les POINTS CLÉS sont dans le bloc « ::: notes » de chaque
+    diapositive (« ::: speech » = discours complet ; « ::: bullets » = points clés).
+  - Les FIGURES sont dans figures/ : remplacer le fichier PNG (même nom) ou
+    changer le chemin dans la balise <img src="...">.
+  - Les TABLEAUX viennent des CSV de data/ (voir le bloc R « setup »).
+  - Durée cible d'une diapositive : attribut data-sec (en secondes).
+  - Mise en page / couleurs : assets/deck.css. Navigation : assets/deck.js.
+ Rendu : bouton « Knit » dans RStudio, ou source("render.R") pour HTML + PDF.
+ Structure : chaque diapositive est un bloc « :::::: {.slide ...} ».
+ Ne rien écrire entre deux diapositives (hors blocs R sans sortie).
+=====================================================================
+-->
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = FALSE, message = FALSE, warning = FALSE)
+
+# Lecture des tableaux du manuscrit (valeurs recopiées à l'identique, en texte
+# pour conserver le format exact : "2.5", "<0.001", "0.346 / 0.478"...)
+tab32 <- read.csv("data/tableau_3_2.csv", colClasses = "character",
+                  encoding = "UTF-8", check.names = FALSE)
+tab42 <- read.csv("data/tableau_4_2.csv", colClasses = "character",
+                  encoding = "UTF-8", check.names = FALSE)
+
+# Petite fonction (R de base, sans dépendance) qui écrit un tableau HTML.
+# - cols : colonnes à afficher ; noms : en-têtes affichés
+# - les lignes avec row_type == "group" sont mises en gras
+tableau_html <- function(df, cols, noms, caption = NULL, classe = "tbl") {
+  esc <- function(x) {
+    x <- gsub("&", "&amp;", x, fixed = TRUE)
+    x <- gsub("<", "&lt;", x, fixed = TRUE)
+    gsub(">", "&gt;", x, fixed = TRUE)
+  }
+  entete <- paste0("<th>", esc(noms), "</th>", collapse = "")
+  lignes <- vapply(seq_len(nrow(df)), function(i) {
+    cl <- if (!is.null(df$row_type) && identical(df$row_type[i], "group")) ' class="grp"' else ""
+    paste0("<tr", cl, ">", paste0("<td>", esc(unlist(df[i, cols])), "</td>", collapse = ""), "</tr>")
+  }, character(1))
+  cap <- if (is.null(caption)) "" else paste0("<caption>", caption, "</caption>")
+  htmltools::HTML(paste0('<table class="', classe, '">', cap,
+                         "<thead><tr>", entete, "</tr></thead><tbody>",
+                         paste(lignes, collapse = ""), "</tbody></table>"))
+}
+
+# Affiche soit le tableau CSV, soit l'image du manuscrit (paramètre « tableaux »)
+afficher_tableau <- function(tableau_csv, image, alt) {
+  if (params$tableaux == "image") {
+    htmltools::HTML(sprintf('<div class="imgwrap"><img src="%s" alt="%s"></div>', image, alt))
+  } else tableau_csv
+}
+
+grp_42 <- c("coastal with lower fishing dependence (n = 267)",
+            "coastal with higher fishing dependence (n = 89)",
+            "Inland (n = 89)")
+```
+
+:::::: {.slide .s-title data-title="Titre" data-sec="30"}
+<img class="photo" src="figures/photos/cover.jpg" alt="">
+<div class="veil"></div>
+<div class="logos"><img src="figures/logos/ihsm.png" alt="Logo IH.SM, Université de Toliara"><img src="figures/logos/ed.png" alt="Logo École doctorale Sciences marines et halieutiques"></div>
+
+::::: pad
+::: {.kicker .rise}
+Thèse de doctorat · Sciences marines et halieutiques · IH.SM, Université de Toliara
+:::
+
+# Conditions socio-économiques et risques *environnementaux et sanitaires* dans les communautés de la baie de Ranobe {.rise .d1}
+
+::: {.author .rise .d2}
+Aroniaina Manampitahiana Falinirina
+:::
+
+::: {.who .rise .d3}
+[Direction]{} [Pr Gildas G.B. Todinanahary]{} [Co-direction]{} [Pr Christopher D. Golden]{} [Encadrement]{} [Dr Jacqueline Razanoelisoa]{}
+:::
+:::::
+
+::: coord
+Baie de Ranobe · Atsimo Andrefana\
+22°58′–23°14′ S · 43°28′–43°37′ E
+:::
+
+::::: notes
+:::: speech
+Monsieur le Président, Mesdames et Messieurs les membres du comité, bonjour et merci de votre présence.
+
+J’ai le plaisir de vous présenter mon travail de thèse intitulé « Conditions socio-économiques et risques environnementaux et sanitaires dans les communautés de la baie de Ranobe, sud-ouest de Madagascar ». Il a été réalisé sous la direction du Professeur Gildas Todinanahary, la codirection du Professeur Christopher Golden et l’encadrement du Docteur Jacqueline Razanoelisoa.
+::::
+
+:::: bullets
+- Salutations, remerciements
+- Titre de la thèse
+- Direction, co-direction, encadrement
+::::
+:::::
+::::::
+
+:::::: {.slide data-title="Contexte et problématique" data-sec="75"}
+::::: pad
+:::: split
+::: txt
+[01 · Contexte]{.kicker .rise}
+
+## Des ménages dépendants des ressources marines pour leurs moyens de subsistance et leur alimentation {.rise .d1 style="font-size:52px"}
+
+<div class="pressures rise d2">
+<div><b>Récifs sous pression</b>Pression de pêche et changement climatique</div>
+<div><b>Aire protégée depuis 2015</b>Gestion transférée à MNP en 2025, récifs artificiels (cohorte HIARA du projet AMRS Restore)</div>
+</div>
+
+[Deux lacunes : peu de données à l'échelle des **ménages**, et trois questions étudiées **séparément**.]{.gapnote .rise .d3}
+
+<div class="gap3 rise d4">
+<div class="g g1"><small>Moyens d'existence</small>Qui pratique la pêche, et pourquoi ?</div>
+<div class="g g2"><small>Vulnérabilité</small>Les ménages dépendants de la pêche sont-ils plus vulnérables ?</div>
+<div class="g g3"><small>Santé</small>Les ressources marines constituent-elles une source d'exposition au mercure ?</div>
+</div>
+:::
+
+<figure class="ph-frame rise d2" style="margin:0"><img src="figures/photos/fisher.jpg" alt="Pêcheurs et pirogue sur la plage, baie de Ranobe"><figcaption>Pêcheurs et pirogue à balancier, baie de Ranobe</figcaption></figure>
+::::
+:::::
+
+<div class="foot"><span>Baie de Ranobe</span><span class="wave"></span><span>Contexte</span></div>
+
+::::: notes
+:::: speech
+Dans la baie de Ranobe, la mer n’est pas seulement un espace naturel : elle nourrit les familles et
+leur fournit une part importante de leurs revenus. Mais cette dépendance soulève une question :
+que se passe-t-il lorsque la pêche devient difficile, à cause du mauvais temps ou des pressions sur
+les récifs ? Et les aliments marins, pourtant essentiels, peuvent-ils aussi exposer les habitants à
+certains contaminants ? La baie, située au nord de Toliara, est concernée à la fois par la
+conservation des récifs, les activités de pêche et les besoins quotidiens des communautés. Pour agir
+utilement, il ne suffit donc pas de connaître l’état des récifs : il faut comprendre les conditions de
+vie des ménages. Or, les études sur la pêche, la vulnérabilité et l’exposition alimentaire ont souvent
+été conduites séparément. C’est ce lien entre ressources, conditions de vie et santé que j’ai cherché
+à éclairer.
+::::
+
+:::: bullets
+- Dépendance aux récifs : <b>revenus + alimentation</b>
+- Pressions : pêche, changement climatique
+- Ranobe : aire protégée 2015, MNP 2025, récifs artificiels HIARA
+- Lacunes : peu de données <b>ménage</b> ; 3 questions étudiées <b>séparément</b>
+- Pêche · vulnérabilité · mercure, dans les mêmes villages
+::::
+:::::
+::::::
+
+:::::: {.slide data-title="Question, objectifs et hypothèses" data-sec="75"}
+::::: pad
+[02 · Objectifs]{.kicker .rise}
+
+::: {.question .rise .d1}
+Dans quelle mesure la dépendance des ménages aux ressources marines, source de revenus et d'aliments, est-elle associée à leur vulnérabilité socio-économique et à leur exposition à un risque sanitaire d'origine alimentaire ?
+:::
+
+:::: objs
+::: {.obj .frag}
+[Objectif 1 · Chapitre 3]{.n}
+
+### Déterminants de la pratique de la pêche
+
+[Recensement de 12 villages côtiers]{.ch}
+
+[**H1** La pêche est plus probable chez les hommes et les Vezo, moins probable chez les plus instruits.]{.h}
+:::
+
+::: {.obj .frag}
+[Objectif 2 · Chapitre 4]{.n}
+
+### Vulnérabilité des moyens de subsistance
+
+[LVI-IPCC, 14 villages]{.ch}
+
+[**H2** Les villages côtiers les plus dépendants de la pêche sont les plus vulnérables.]{.h}
+:::
+
+::: {.obj .frag}
+[Objectif 3 · Chapitre 5]{.n}
+
+### Mercure dans les aliments et exposition des ménages
+
+[Aliments marins et terrestres]{.ch}
+
+[**H3** L'exposition est plus forte sur la côte et augmente avec la consommation d'espèces prédatrices.]{.h}
+:::
+::::
+
+::: {.flow .rise .d4}
+[Qui dépend de la mer ?]{} [→]{.arrow} [Cette dépendance rend-elle vulnérable ?]{} [→]{.arrow} [La ressource est-elle un risque ?]{}
+:::
+:::::
+
+<div class="foot"><span>Baie de Ranobe</span><span class="wave"></span><span>Objectifs</span></div>
+
+::::: notes
+:::: speech
+La question centrale de cette thèse est la suivante : dans quelle mesure la dépendance des ménages aux ressources marines, source de revenus et d'aliments, est-elle associée à leur vulnérabilité socio-économique et à leur exposition à un risque sanitaire d'origine alimentaire ?
+
+Pour y répondre, j’ai organisé le travail autour de trois questions complémentaires.
+D’abord, qui pratique la pêche, et quels facteurs sociaux y sont associés ? Ensuite, les villages où la
+pêche occupe une place plus importante sont-ils aussi ceux où les ménages sont les plus
+vulnérables aux perturbations ? Enfin, quelle est l’exposition au mercure par l’alimentation,
+notamment par les produits de la mer ? Ces trois volets ne mesurent pas exactement la même
+chose, mais ils permettent de regarder une même réalité sous trois angles : les activités, les
+difficultés rencontrées et l’alimentation
+::::
+
+:::: bullets
+- Question centrale : dépendance à la mer → <b>vulnérabilité</b> et <b>risque sanitaire</b> ?
+- O1 / H1 : déterminants de la pêche (hommes, Vezo +, éducation −)
+- O2 / H2 : vulnérabilité (LVI-IPCC), plus forte si forte dépendance
+- O3 / H3 : mercure, plus élevé sur la côte et avec les prédateurs
+::::
+:::::
+::::::
+
+:::::: {.slide data-title="Zone d'étude et dispositif" data-sec="75"}
+::::: pad
+[03 · Zone d'étude et dispositif]{.kicker .rise}
+
+:::: site
+::: {.fig .rise .d1}
+<div class="imgwrap"><img src="figures/manuscrit/fig3_1.png" alt="Figure 3.1 : localisation des villages côtiers de la baie de Ranobe"></div>
+
+[[Figure 3.1 · Chapitre 3 · PDF p. 38]{.src} Location of coastal villages along the Bay of Ranobe, southwestern Madagascar, surveyed in 2022]{.figcaption}
+:::
+
+::: minw
+## 14 villages, trois composantes, une même cohorte {.rise .d1 style="font-size:46px;margin-top:0"}
+
+<div class="sectors rise d2">
+<span><b>côtiers</b>Ambotsibotsiky · Songeritelo · Beravy · Ambalaboy</span>
+<span>Ifaty · Mangily · Amboaboaky · Madiorano</span>
+<span>Betsibaroky · Ambolimailaky · Andrevo · Fitsitiky</span>
+<span><b>Rétro-littoral</b>Ranobe · Ankatrakatraky (~10 km)</span>
+</div>
+
+<div class="counters" style="margin-top:20px">
+<div class="counter rise d2"><div class="v" data-count="18547">18 547</div><div class="l">personnes recensées (4 057 ménages, 2022)</div></div>
+<div class="counter rise d3"><div class="v" data-count="445">445</div><div class="l">ménages suivis sur 4 passages (2025)</div></div>
+<div class="counter rise d4"><div class="v" data-count="250">250</div><div class="l">échantillons d'aliments analysés (sur 387)</div></div>
+</div>
+
+<div class="timeline">
+<div class="phase rise d3"><span class="yr">2022</span><div class="card"><b>Recensement exhaustif</b><p>Porte-à-porte, 12 villages côtiers, taux de réponse 89 %.</p><div class="feeds">→ Objectif 1</div></div></div>
+<div class="phase rise d4"><span class="yr">2023–2025</span><div class="card"><b>Suivi trimestriel HIARA</b><p>Rappels alimentaires 24 h et poids (5 passages 2023–24) ; module aléas (4 passages 2025).</p><div class="feeds">→ Objectifs 2 et 3</div></div></div>
+<div class="phase rise d5"><span class="yr">Août 2024</span><div class="card"><b>Échantillons d'aliments</b><p>Aliments marins et terrestres choisis selon leur fréquence de consommation.</p><div class="feeds">→ Objectif 3</div></div></div>
+</div>
+:::
+::::
+:::::
+
+<div class="foot"><span>Vezo 57 % · Masikoro 18 % de la population recensée</span><span class="wave"></span><span>Méthodologie</span></div>
+
+::::: notes
+:::: speech
+Les travaux ont été réalisés dans la baie de Ranobe. La première étude couvre douze villages
+côtiers ; les deux autres incluent également deux villages situés en retrait du littoral, où les
+activités agricoles sont plus présentes. Ce contraste est important pour comparer des façons
+différentes de gagner sa vie. Les données ont été recueillies à plusieurs moments. En 2022, un
+recensement a couvert 18 547 personnes appartenant à 4 057 ménages dans les douze villages
+côtiers. En 2025, 445 ménages de quatorze villages ont participé à quatre passages d’enquête sur
+les perturbations affectant leurs moyens de subsistance. Enfin, 250 échantillons d’aliments locaux,
+marins et terrestres, ont été analysés pour le mercure, et les données de consommation de 472
+ménages ont servi à estimer leur exposition. L’intérêt de ce dispositif est de rapprocher des
+informations sociales, environnementales et alimentaires dans une même région, tout en tenant
+compte de leurs périodes de collecte différentes.
+::::
+
+:::: bullets
+- 14 villages : 12 côtiers (Sud, Centre, Nord) + 2 rétro-littoraux
+- Vezo 57 %, Masikoro 18 %
+- 2022 : recensement, <b>18 547</b> pers., 4 057 ménages, 89 % de réponse
+- 2023–2025 : suivi HIARA, <b>445</b> ménages en 2025 (4 passages)
+- Août 2024 : 387 échantillons, <b>250</b> analysés
+::::
+:::::
+::::::
+
+:::::: {.slide data-title="Méthodes" data-sec="75"}
+::::: pad
+[04 · Méthodes]{.kicker .rise}
+
+## Une méthode adaptée à chaque objectif {.rise .d1}
+
+:::: methods
+::: {.m .rise .d1}
+<img class="img" src="figures/photos/beach.jpg" alt="">
+<div class="top"><span class="n">Objectif 1</span><h3>Régression logistique à effets mixtes</h3></div>
+<div class="body">
+<div class="eq">logit P(pêcheur) = sexe + âge + ethnie + résidence + éducation + <u>(1 | village)</u><small>individus actifs, odds ratios (IC 95 %)</small></div>
+<p>Le village en effet aléatoire tient compte du regroupement des individus ; l'ICC mesure la part de variance entre villages.</p>
+</div>
+:::
+
+::: {.m .rise .d2}
+<img class="img" src="figures/photos/survey.jpg" alt="">
+<div class="top"><span class="n">Objectif 2</span><h3>LVI et LVI-IPCC (Hahn et al., 2009)</h3></div>
+<div class="body">
+<div class="eq">LVI-IPCC = (Exposition − Capacité adaptative) × Sensibilité<small>21 indicateurs → 7 composantes → 3 facteurs · de −1 à +1</small></div>
+<div class="groups">
+<span><i class="dot" style="background:var(--g-low)"></i>Côtiers, moindre dépendance (n = 267)</span>
+<span><i class="dot" style="background:var(--g-high)"></i>Côtiers, forte dépendance &gt; 80 % (n = 89)</span>
+<span><i class="dot" style="background:var(--g-in)"></i>Rétro-littoral (n = 89)</span>
+</div>
+<p style="font-size:17px;color:var(--muted)">Modèles linéaires mixtes, village aléatoire (F de Kenward-Roger)</p>
+</div>
+:::
+
+::: {.m .rise .d3}
+<img class="img" src="figures/photos/lab.jpg" alt="">
+<div class="top"><span class="n">Objectif 3</span><h3>Mercure total et indice de danger</h3></div>
+<div class="body">
+<p>Analyseur direct de mercure (EPA 7473) sur échantillons lyophilisés.</p>
+<div class="eq">HI = HQ<sub>MeHg</sub> + HQ<sub>inorg</sub>,  HQ = EDI×7 / PTWI<small>PTWI JECFA : 1,6 (MeHg, produits de la mer) et 4 µg/kg pc/sem. HI ≥ 1 : dépassement possible</small></div>
+<p style="font-size:17px;color:var(--muted)">EDI calculé avec le poids de chaque individu, puis moyenné par ménage (n = 472)</p>
+</div>
+:::
+::::
+:::::
+
+<div class="foot"><span>Analyses sous R</span><span class="wave"></span><span>Méthodes</span></div>
+
+::::: notes
+:::: speech
+Pour chaque question, j’ai utilisé un outil adapté. Pour comprendre qui pêche, j’ai comparé les
+caractéristiques des personnes qui pratiquent ou non cette activité : sexe, âge, appartenance
+ethnique, niveau d’instruction et résidence, tout en tenant compte des différences entre villages.
+Pour mesurer la vulnérabilité, j’ai construit un indice à partir de vingt et un indicateurs. L’idée est
+simple : regarder à la fois les perturbations auxquelles un ménage est exposé, sa sensibilité à ces
+perturbations et les ressources dont il dispose pour y faire face. Ces dimensions ne sont pas
+interchangeables. Enfin, pour le volet sanitaire, j’ai mesuré le mercure total dans des aliments, puis
+combiné ces résultats avec les quantités consommées et le poids des personnes. J’ai comparé
+l’exposition estimée à des valeurs de référence internationales. Un indice de danger égal ou
+supérieur à un signale un possible dépassement de ces valeurs : ce n’est pas un diagnostic de
+maladie.
+::::
+
+:::: bullets
+- O1 : régression logistique mixte, <b>village aléatoire</b>
+- O2 : LVI / LVI-IPCC (Hahn 2009), 21 indicateurs, 7 composantes, 3 facteurs
+- LVI-IPCC = (E − CA) × S, de −1 à +1 ; 3 groupes, modèles mixtes
+- O3 : DMA (EPA 7473) → EDI → HQ / HI vs PTWI JECFA
+- <b>HI ≥ 1</b> = dépassement possible
+::::
+:::::
+::::::
+
+:::::: {.slide data-title="Résultat 1 : qui pêche ?" data-sec="90"}
+::::: pad
+[05 · Résultat 1 **Chapitre 3**]{.kicker .rise}
+
+## La pêche est structurée par le sexe, l'identité vezo et l'éducation {.rise .d1}
+
+:::: {.figrow style="grid-template-columns:1fr 1fr"}
+::: {.fig .rise .d2}
+::: tblwrap
+```{r tableau-3-2}
+afficher_tableau(
+  tableau_html(tab32,
+    cols = c("predictor", "odds_ratio", "ci", "p"),
+    noms = c("Predictors", "Odds Ratios", "CI", "p"),
+    classe = "tbl small"),
+  image = "figures/manuscrit/tab3_2.png", alt = "Tableau 3.2 du manuscrit")
+```
+:::
+
+[[Tableau 3.2 · Chapitre 3 · PDF p. 63–64]{.src} Results of the mixed-effects logistic regression model showing factors associated with fishing activity in 2022 (odds ratios with 95 % confidence intervals). Reference categories: women for sex, non-Vezo for ethnicity, non-resident for residency status, and no formal education for education level.]{.figcaption}
+:::
+
+::: col
+:::: {.fig .rise .d3}
+<div class="imgwrap"><img src="figures/manuscrit/fig3_9.png" alt="Figure 3.9 : pourcentage de pêcheurs et glaneurs par village"></div>
+
+[[Figure 3.9 · Chapitre 3 · PDF p. 63]{.src} Percentage of fishers and gleaners among the employed people in the 12 villages of the Bay of Ranobe in 2022]{.figcaption}
+::::
+
+<div class="bigstats">
+<div class="stat rise d4"><div class="v">17 ans</div><div class="l">âge médian de la population recensée</div></div>
+<div class="stat hot rise d5"><div class="v">ICC 0,2</div><div class="l">≈ 20 % de la variance entre villages</div></div>
+</div>
+:::
+::::
+:::::
+
+<div class="foot"><span>H1 étayée · associations, pas de causalité</span><span class="wave"></span><span>Résultats</span></div>
+
+::::: notes
+:::: speech
+Premier constat : la pêche n’occupe pas la même place pour tout le monde. La population recensée
+est très jeune, avec un âge médian de dix-sept ans, et la proportion d’actifs pratiquant la pêche
+varie fortement d’un village à l’autre. Les analyses montrent aussi de grandes différences sociales.
+À caractéristiques comparables, les hommes présentent des cotes de participation à la pêche
+environ douze fois plus élevées que les femmes, et les personnes Vezo environ deux fois et demie
+plus élevées que les non-Vezo. À l’inverse, avoir atteint le secondaire ou l’université est associé à
+des cotes de participation nettement plus faibles, d’environ 81 %. Ce résultat ne signifie pas que
+l’école pousse automatiquement les jeunes à quitter la pêche ; il indique une association entre parcours scolaires et activités exercées. Autrement dit, la dépendance à la pêche dépend autant du
+contexte social et des possibilités d’activité que de la proximité de la mer.
+::::
+
+:::: bullets
+- Population jeune (âge médian <b>17 ans</b>), peu instruite
+- Pêcheurs : <b>23 %</b> (Mangily) à <b>86 %</b> (Songeritelo)
+- Hommes OR <b>12,3</b> ; Vezo OR <b>2,5</b>
+- Secondaire/université : <b>−81 %</b> ; résidence n.s.
+- ICC 0,20 · H1 étayée · associations, pas causalité
+::::
+:::::
+::::::
+
+:::::: {.slide data-title="Résultat 2 : vulnérabilité" data-sec="75"}
+::::: pad
+[06 · Résultat 2 **Chapitre 4**]{.kicker .rise}
+
+## Pas de différence significative de vulnérabilité entre groupes de villages {.rise .d1}
+
+:::: {.figrow style="grid-template-columns:1.02fr .98fr"}
+<figure class="fig tabs rise d2">
+<div class="figtabs" role="tablist">
+<button class="tg" aria-pressed="true" data-i="0">Fig. 4.2 · Composantes</button>
+<button class="tg" aria-pressed="false" data-i="1">Fig. 4.3 · Facteurs GIEC</button>
+<button class="tg" aria-pressed="false" data-i="2">Fig. 4.4 · LVI-IPCC</button>
+</div>
+<div class="imgwrap"><img src="figures/manuscrit/fig4_2.png" alt="Figure 4.2"><img hidden src="figures/manuscrit/fig4_3.png" alt="Figure 4.3"><img hidden src="figures/manuscrit/fig4_4.png" alt="Figure 4.4"></div>
+<figcaption><span class="cap"><span class="src">Figure 4.2 · Chapitre 4 · PDF p. 80</span>Vulnerability spider diagram of the major components of the LVI for the 3 village groups</span><span class="cap" hidden><span class="src">Figure 4.3 · Chapitre 4 · PDF p. 83</span>Vulnerability triangle diagram of the contributing factors of the LVI-IPCC for the 3 village groups</span><span class="cap" hidden><span class="src">Figure 4.4 · Chapitre 4 · PDF p. 84</span>Contributing factors and LVI-IPCC for the 3 village groups (model-estimated means and 95% of confidence intervals</span></figcaption>
+</figure>
+
+::: col
+<div class="bigstats">
+<div class="stat rise d2"><div class="v">0,03–0,05</div><div class="l">LVI-IPCC des trois groupes (n.s.)</div></div>
+<div class="stat rise d3"><div class="v">16 %</div><div class="l">de la variance de l'exposition expliquée par les groupes</div></div>
+</div>
+
+:::: {.fig .rise .d3}
+::::: tblwrap
+```{r tableau-4-2-extrait}
+afficher_tableau(
+  tableau_html(tab42[1:4, ],
+    cols = c("component", "unit", "coastal_lower", "coastal_higher", "inland"),
+    noms = c("Component / sub-component", "Unit", grp_42),
+    classe = "tbl small t42"),
+  image = "figures/manuscrit/tab4_2_extrait_socio.png", alt = "Extrait du Tableau 4.2")
+```
+:::::
+
+[[Tableau 4.2 (extrait) · Chapitre 4 · PDF p. 81]{.src} Seule différence nette : le profil socio-démographique. <button class="linkbtn" type="button" data-zoom-target="#tab42-complet">Voir le tableau complet</button>]{.figcaption}
+::::
+
+[H2 non étayée]{.verdict .v-no}
+:::
+::::
+:::::
+
+::: {#tab42-complet .zoomsrc}
+```{r tableau-4-2-complet}
+if (params$tableaux == "image") {
+  htmltools::HTML('<img src="figures/manuscrit/tab4_2.png" alt="Tableau 4.2" style="max-width:100%">')
+} else {
+  tableau_html(tab42,
+    cols = c("component", "unit", "coastal_lower", "coastal_higher", "inland"),
+    noms = c("Component / sub-component", "Unit", grp_42),
+    classe = "tbl t42",
+    caption = "<b>Tableau 4.2 :</b> Mean sub-component values (in their original units) and major component scores (0-1, 1= most vulnerable) by village group. Exposure sub-components are means of the four survey rounds (January-October 2025). p: group effect from the linear mixed models (Kenward-Roger F-test)")
+}
+```
+:::
+
+<div class="foot"><span>445 ménages · 14 villages · 2025</span><span class="wave"></span><span>Résultats</span></div>
+
+::::: notes
+:::: speech
+Passons maintenant à la vulnérabilité. Je m’attendais à ce que les villages les plus dépendants de la
+pêche présentent les scores les plus élevés. Ce n’est pas ce que montrent les données : lorsque l’on
+considère l’indice global, les différences entre les trois groupes de villages ne sont pas
+statistiquement significatives. Mais cette apparente similarité cache des réalités différentes. Dans
+les villages de l’arrière-pays, les ménages présentent un profil socio-démographique moins
+favorable : davantage de personnes à charge, moins d’instruction et souvent moins de ressources
+pour faire face aux difficultés. Par exemple, 56 % des chefs de ménage interrogés dans ce groupe
+n’ont jamais été scolarisés. Le message est donc important : un score global peut être proche d’un
+groupe à l’autre sans que les besoins soient identiques. Pour savoir où agir, il faut regarder les
+composantes de l’indice, et pas seulement sa valeur finale.
+::::
+
+:::: bullets
+- LVI moyen 0,43 ; LVI-IPCC moyen 0,02
+- LVI-IPCC <b>0,03–0,05</b> dans les 3 groupes : n.s.
+- Seule différence : profil socio-démo rétro-littoral <b>0,40</b> vs 0,21–0,24
+- Femme cheffe 47 %, chef non scolarisé 56 %
+- Groupes = 16 % de la variance d'exposition · <b>H2 non étayée</b>
+::::
+:::::
+::::::
+
+:::::: {.slide data-title="Résultat 2 : calendrier de l'exposition" data-sec="75"}
+::::: pad
+[07 · Résultat 2 **Chapitre 4**]{.kicker .rise}
+
+## L'exposition aux aléas dépend de la saison dans le rétro-littoral {.rise .d1}
+
+:::: {.figrow style="grid-template-columns:1.32fr .68fr"}
+::: {.fig .rise .d2}
+<div class="imgwrap"><img src="figures/manuscrit/fig4_6.png" alt="Figure 4.6"></div>
+
+[[Figure 4.6 · Chapitre 4 · PDF p. 86]{.src} Frequency (a) and intensity (b) of climate disturbances affecting livelihoods reported by households in four survey rounds in 2025, by village group. Each round recalls the previous three months. Values are household means with 95% confidence intervals]{.figcaption}
+:::
+
+::: {.col style="gap:18px"}
+[**Côte :** perturbations à chaque passage (fréquence 1,9–2,3).]{.callout .rise .d3}
+
+[**Rétro-littoral :** 1,78 en janvier → 0,24 en octobre (saison cyclonique et pluvieuse).]{.callout .rise .d3 style="border-color:var(--g-in)"}
+
+<div class="panel rise d4">
+<h3>Si l'exposition était mesurée en octobre seulement</h3>
+<p class="note" style="font-size:19px;color:var(--ink);margin-top:8px">Rétro-littoral significativement moins exposé (0,10 vs 0,60–0,64 ; p = 0,002) et LVI-IPCC plus faible (−0,13 vs 0,01–0,04 ; p = 0,004).</p>
+<p class="note" style="margin-top:8px">Source : §4.3.5, analyses de sensibilité</p>
+</div>
+
+[Une mesure en saison sèche aurait **sous-estimé** la vulnérabilité des ménages de l'arrière-pays.]{.note .rise .d5}
+:::
+::::
+:::::
+
+<div class="foot"><span>Interaction groupe × passage : p &lt; 0,001</span><span class="wave"></span><span>Résultats</span></div>
+
+::::: notes
+:::: speech
+Pourquoi le calendrier change-t-il autant notre interprétation ? Sur la côte, le vent et l’état de la
+mer peuvent empêcher les sorties de pêche à différentes périodes de l’année. Ce sont parfois des
+interruptions répétées, même sans cyclone majeur. Dans l’arrière-pays, les perturbations des
+activités sont surtout concentrées pendant la saison des pluies et des cyclones, notamment à cause
+des pluies tardives ou des inondations. Les quatre passages d’enquête montrent clairement ce
+contraste. Si nous avions interrogé les ménages uniquement en octobre, période plus calme pour
+l’arrière-pays, nous aurions conclu qu’ils étaient nettement moins exposés et moins vulnérables.
+En couvrant l’année, cette différence n’apparaît plus significative. Ainsi, une enquête ponctuelle
+risque de confondre une période favorable avec une situation durablement moins vulnérable.
+::::
+
+:::: bullets
+- Côte : perturbations <b>toute l'année</b> (état de la mer)
+- Rétro-littoral : <b>saison cyclonique</b> ; fréquence 1,78 (jan.) → 0,24 (oct.)
+- Octobre seul : exposition 0,10 vs 0,60–0,64 (p = 0,002)
+- → vulnérabilité de l'arrière-pays <b>sous-estimée</b>
+- Mesurer sur un cycle saisonnier complet
+::::
+:::::
+::::::
+
+:::::: {.slide data-title="Résultat 3 : mercure" data-sec="90"}
+::::: pad
+[08 · Résultat 3 **Chapitre 5**]{.kicker .rise}
+
+## Exposition au mercure faible pour la plupart, concentrée dans quelques ménages côtiers {.rise .d1}
+
+:::: {.figrow style="grid-template-columns:1.25fr .75fr"}
+<figure class="fig tabs rise d2">
+<div class="figtabs" role="tablist">
+<button class="tg" aria-pressed="true" data-i="0">Fig. 5.3 · Aliments</button>
+<button class="tg" aria-pressed="false" data-i="1">Fig. 5.5 · Ménages</button>
+<button class="tg" aria-pressed="false" data-i="2">Fig. 5.6 · Sources du HI</button>
+</div>
+<div class="imgwrap"><img src="figures/manuscrit/fig5_3.png" alt="Figure 5.3"><img hidden src="figures/manuscrit/fig5_5.png" alt="Figure 5.5"><img hidden src="figures/manuscrit/fig5_6.png" alt="Figure 5.6"></div>
+<figcaption><span class="cap"><span class="src">Figure 5.3 · Chapitre 5 · PDF p. 102</span>Mean dry-weight mercury concentration by food item</span><span class="cap" hidden><span class="src">Figure 5.5 · Chapitre 5 · PDF p. 104</span>Household-level mercury exposure risk by village: distribution of long-term household hazard index (HI) values (top; bar = median) and percentage of households with HI ≥ 1, with 95% Wilson confidence intervals (bottom)</span><span class="cap" hidden><span class="src">Figure 5.6 · Chapitre 5 · PDF p. 105</span>Contribution of food groups to the mean household HI in each village. Scombridae are shown separately from other fish. Segments add up to the village mean household HI</span></figcaption>
+</figure>
+
+::: {.col style="gap:14px"}
+<div class="bigstats">
+<div class="stat rise d2"><div class="v">0,103</div><div class="l">HI médian des ménages (n = 472)</div></div>
+<div class="stat hot rise d3"><div class="v">23</div><div class="l">ménages HI ≥ 1 (4,9 %), tous côtiers</div></div>
+</div>
+
+[**Scombridae fumés :** 4 847,34 ppb (n = 4). 1,4 % de la masse de produits de la mer, 75 % de l'EDI d'origine marine ; 11 des 12 ménages consommateurs ont HI ≥ 1.]{.callout .rise .d3}
+
+[**Sans Scombridae :** 23 → 12 ménages, HI max 43,3 → 2,02 ; reste surtout les Exocoetidae (58 %).]{.callout .rise .d4 style="border-color:var(--g-low)"}
+
+[Côte : HI médian 0,119 ; rétro-littoral : 0,041 (p < 0,0001).]{.note .rise .d5}
+
+[H3 partiellement étayée]{.verdict .v-part}
+:::
+::::
+:::::
+
+<div class="foot"><span>Concentrations en poids sec · 76,4 % des échantillons &gt; LOQ</span><span class="wave"></span><span>Résultats</span></div>
+
+::::: notes
+:::: speech
+Le troisième volet examine un autre aspect de la dépendance aux ressources marines :
+l’alimentation. Le mercure peut être présent dans différents aliments, mais les concentrations
+mesurées étaient généralement plus importantes dans les produits de la mer que dans les aliments
+terrestres étudiés. Pour la grande majorité des ménages, l’exposition alimentaire estimée restait
+faible : l’indice de danger médian était de 0,103. Cependant, 23 ménages sur 472, soit 4,9 %,
+dépassaient le seuil de référence, et tous se trouvaient sur la côte. Ces dépassements étaient
+associés, d’une part, à la consommation de poissons de la famille des Scombridae, pour lesquels
+certains échantillons fumés présentaient des concentrations particulièrement élevées ; d’autre part, à une forte consommation de produits de la mer, notamment des Exocoetidae. Il faut rester
+prudent : seuls quatre échantillons de Scombridae fumés ont été analysés et le mercure a été
+mesuré sous sa forme totale. Les résultats justifient donc des analyses complémentaires et des
+messages ciblés, plutôt qu’une recommandation générale d’éviter le poisson.
+::::
+
+:::: bullets
+- 76 % des échantillons &gt; LOQ ; gradient terrestre &lt; feuilles &lt; marin
+- Scombridae fumés : <b>4 847 ppb</b> (4 échantillons)
+- HI médian <b>0,10</b> ; <b>23 ménages (4,9 %)</b> HI ≥ 1, tous côtiers
+- Causes : Scombridae (11/12 consommateurs) ou forte consommation d'Exocoetidae
+- Sans Scombridae : 23 → 12 · <b>H3 partiellement étayée</b>
+::::
+:::::
+::::::
+
+:::::: {.slide data-title="Discussion générale" data-sec="75"}
+::::: pad
+[09 · Discussion générale]{.kicker .rise}
+
+## La vulnérabilité dépend moins de la dépendance aux ressources marines que de sa nature {.rise .d1 style="font-size:52px"}
+
+:::: synth
+::: hyps
+<div class="hyp rise d1"><span class="verdict v-ok">H1 · étayée</span><p class="t">Hommes (OR 12,3), Vezo (OR 2,5) ; secondaire et plus : −81 %</p></div>
+<div class="hyp rise d2"><span class="verdict v-no">H2 · non étayée</span><p class="t">Vulnérabilité composite similaire ; profil socio-démographique défavorable dans l'arrière-pays</p></div>
+<div class="hyp rise d3"><span class="verdict v-part">H3 · partiellement</span><p class="t">Plus élevée sur la côte, mais près de la moitié des dépassements viennent des Exocoetidae (planctonophages)</p></div>
+:::
+
+::: facets
+<div class="facet frag"><h3><svg class="ic" viewBox="0 0 34 34"><circle cx="17" cy="17" r="13" fill="none" stroke="#11807a" stroke-width="3"/><path d="M17 8v9l6 4" stroke="#11807a" stroke-width="3" fill="none" stroke-linecap="round"/></svg>Calendrier des aléas</h3>Continu sur la côte (état de la mer), saisonnier dans l'arrière-pays.</div>
+<div class="facet frag"><h3><svg class="ic" viewBox="0 0 34 34"><path d="M4 17c6-8 16-8 22 0-6 8-16 8-22 0z" fill="#d9573a"/><path d="M26 17l5-5v10z" fill="#d9573a"/><circle cx="11" cy="15" r="1.8" fill="#fff"/></svg>Espèces et quantités</h3>Le risque mercure dépend de ce qui est mangé, et en quelle quantité.</div>
+<div class="facet frag"><h3><svg class="ic" viewBox="0 0 34 34"><path d="M3 13l14-7 14 7-14 7z" fill="#0e2d3a"/><path d="M9 16v7c4 4 12 4 16 0v-7" fill="none" stroke="#0e2d3a" stroke-width="3"/></svg>Éducation</h3>Facteur transversal : liée à la pêche et absente chez 56 % des chefs de ménage du rétro-littoral.</div>
+<div class="facet frag"><h3><svg class="ic" viewBox="0 0 34 34"><circle cx="9" cy="22" r="5" fill="#6f7d8c"/><circle cx="24" cy="12" r="6" fill="#11807a"/><circle cx="25" cy="26" r="3.5" fill="#d9573a"/></svg>L'échelle du village</h3>Variation forte entre villages dans les trois volets (isolement, marché, tourisme).</div>
+<div class="concept frag"><span class="mono">Apport conceptuel</span><ul><li>Mesurer l'exposition <b>en lien avec les moyens de subsistance</b> et sur un cycle saisonnier complet</li><li>Examiner <b>séparément</b> exposition, sensibilité et capacité adaptative</li><li>Intégrer la <b>qualité sanitaire des aliments</b> aux indicateurs de vulnérabilité</li></ul></div>
+:::
+::::
+:::::
+
+<div class="foot"><span>Cadre « One Health » : environnement, moyens de subsistance, santé</span><span class="wave"></span><span>Discussion</span></div>
+
+::::: notes
+:::: speech
+Que retenir de ces trois volets ensemble ? La dépendance aux ressources marines, mesuré par la part de pêcheurs dans le village, ne suffit pas à caractériser la vulnérabilité des ménages. Ce qui compte, c'est la nature de ce lien.
+
+D'abord le calendrier des aléas qui est toujours continu sur la côte, mais saisonnier dans le rétro-littoral.
+Etre dans un village très tourné vers la pêche ne suffit pas à prédire le
+niveau global de vulnérabilité
+
+Pour la santé, ce n’est pas uniquement le fait de vivre sur la côte qui importe : les espèces consommées et les quantités jouent un rôle déterminant dans
+l’exposition estimée au mercure.
+
+Le lien à la mer n’est pas le même pour tous : il dépend des activités possibles, du genre, de l’identité sociale et de
+l’éducation.
+
+Enfin, le village est une échelle importante de variation dans les trois parties.
+
+Sur le plan conceptuel, ces résultats invitent à mesurer l'exposition en lien avec les moyens de subsistance et sur une saison complète, à examiner séparément les composantes de la vulnérabilité, et à intégrer la qualité sanitaire des aliments, dans une approche One Health.
+::::
+
+:::: bullets
+- Message : la <b>nature</b> du lien à la mer, pas son intensité
+- Calendrier des aléas · espèces et quantités
+- <b>Éducation</b> : facteur transversal
+- Le <b>village</b> : échelle clé de variation
+- Conceptuel : exposition liée aux moyens de subsistance, composantes séparées, One Health
+::::
+:::::
+::::::
+
+:::::: {.slide data-title="Difficultés et limites" data-sec="75"}
+::::: pad
+[10 · Difficultés et limites]{.kicker .rise}
+
+## Ce que les données permettent, et ce qu'elles ne permettent pas {.rise .d1}
+
+:::: limits
+::: {.lim .rise .d1}
+[Transversale]{.tag}
+
+### Données collectées à trois dates
+
+2022, 2024 et 2025, pas toujours sur les mêmes ménages : liens entre chapitres à l'échelle du village, pas du ménage.
+
+[Relier les jeux de données pour les ménages communs]{.resp}
+:::
+
+::: {.lim .rise .d2}
+[Statistique]{.tag}
+
+### Peu de villages par groupe
+
+3 villages côtiers à forte dépendance, 2 rétro-littoraux. Absence de différence ≠ preuve d'équivalence.
+
+[Lecture prudente, décomposition de la variance]{.resp}
+:::
+
+::: {.lim .rise .d3}
+[Laboratoire]{.tag}
+
+### Mercure total, échantillons limités
+
+Pas de spéciation MeHg ; Scombridae = 4 échantillons fumés de 2 villages ; 250 analysés sur 387.
+
+[Compléter Scombridae frais et fumés, spéciation]{.resp}
+:::
+
+::: {.lim .rise .d3}
+[Exposition]{.tag}
+
+### Aliments non mesurés
+
+≈ ¼ de la masse consommée sans mesure (dont plus d'⅓ des poissons) : exposition probablement sous-estimée.
+
+[Analyser en priorité poissons et invertébrés]{.resp}
+:::
+
+::: {.lim .rise .d4}
+[Terrain]{.tag}
+
+### Participation et déclarations
+
+11 % des ménages non enquêtés au recensement (refus 7 %, absents 4 %) ; activités souvent déclarées par le chef de ménage.
+
+[Distinguer pêche en mer et pêche à pied]{.resp}
+:::
+
+::: {.lim .rise .d5}
+[Temporelle]{.tag}
+
+### Une seule année de suivi
+
+Exposition suivie d'oct. 2024 à oct. 2025 ; autres composantes du LVI mesurées en oct.–nov. 2025 seulement.
+
+[Suivi pluri-saisonnier et pluriannuel]{.resp}
+:::
+::::
+:::::
+
+<div class="foot"><span>Robustesse : recensement exhaustif, modèles mixtes, analyses de sensibilité</span><span class="wave"></span><span>Limites</span></div>
+
+::::: notes
+:::: speech
+Ces résultats ont plusieurs limites. Les trois volets reposent sur des collectes réalisées à des
+périodes différentes et ne permettent pas d’établir directement, pour chaque ménage, un lien de
+cause à effet entre pratique de la pêche, vulnérabilité et exposition au mercure. Les comparaisons
+de vulnérabilité concernent aussi un nombre limité de villages dans certains groupes, ce qui invite
+à la prudence face aux différences non significatives. Enfin, les estimations alimentaires reposent
+sur des déclarations de consommation et sur une mesure du mercure total, et non de ses
+différentes formes chimiques. Ces limites ne remettent pas en cause l’intérêt des constats ; elles
+délimitent ce que l’on peut raisonnablement affirmer.
+::::
+
+:::: bullets
+- Trois dates (2022, 2024, 2025) → liens à l'échelle <b>village</b>
+- 3 + 2 villages : absence de preuve ≠ équivalence
+- Mercure total, pas MeHg ; Scombridae <b>n = 4</b>
+- ≈ ¼ des aliments non mesurés → sous-estimation
+- Terrain : 11 % non-participation, déclarations par le chef, une seule année
+::::
+:::::
+::::::
+
+:::::: {.slide data-title="Implications et perspectives" data-sec="60"}
+::::: pad
+[11 · Implications et perspectives]{.kicker .rise}
+
+## Des actions ciblées par village ou par ménage {.rise .d1}
+
+:::: impl
+::: recs
+<div class="rec rise d1"><div class="who">Éducation · Ch. 3–4</div><b>Scolarité après le primaire</b>Collèges et lycées plus proches, hébergement, transport.</div>
+<div class="rec rise d2"><div class="who">Ménages côtiers · Ch. 4</div><b>Jours sans pêche</b>Groupes d'épargne, activités complémentaires, information météo.</div>
+<div class="rec rise d3"><div class="who">Rétro-littoral · Ch. 4</div><b>Avant la saison cyclonique</b>Épargne, crédit, soutien en soudure, agriculture plus résiliente.</div>
+<div class="rec rise d4"><div class="who">Santé · Ch. 5</div><b>Prévention ciblée</b>Scombridae et gros consommateurs, sans décourager les produits de mer.</div>
+<div class="rec rise d5" style="grid-column:1/-1"><div class="who">Gestion · Ch. 3–5</div><b>État de référence</b>Pour suivre les récifs artificiels (HIARA) et la cogestion de l'aire protégée.</div>
+:::
+
+::: horizon
+<div class="hz short rise d2"><h3>Court terme</h3><ul><li>Scombridae frais et fumés, plusieurs villages</li><li>Aliments non analysés, spéciation du mercure</li><li>Relier recensement, LVI et exposition par ménage</li></ul></div>
+<div class="hz mid rise d3"><h3>Moyen terme</h3><ul><li>LVI-IPCC sur plusieurs saisons et années</li><li>Effets des récifs artificiels (BACI)</li><li>Biomarqueurs : mercure capillaire, femmes enceintes et jeunes enfants</li></ul></div>
+:::
+::::
+:::::
+
+<div class="foot"><span>Recommandations à adapter avec les acteurs locaux</span><span class="wave"></span><span>Perspectives</span></div>
+
+::::: notes
+:::: speech
+Ces résultats suggèrent surtout des actions mieux ciblées. Sur la côte, il serait utile de renforcer les
+solutions qui aident les ménages à traverser les jours où la mer empêche de pêcher, par exemple
+en soutenant des mécanismes d’épargne ou des activités complémentaires. Dans l’arrière-pays, les
+mesures d’anticipation devraient tenir compte de la saison des pluies, mais aussi du faible accès à
+certaines ressources et à l’éducation. Pour le mercure, la priorité est de confirmer les
+concentrations observées chez les espèces concernées, notamment avec davantage d’échantillons
+et une analyse des formes chimiques du mercure, puis d’élaborer une prévention adaptée aux consommateurs les plus exposés. Enfin, les données produites constituent un état initial précieux
+pour suivre les évolutions futures, notamment dans le contexte des récifs artificiels et de la gestion
+de l’aire protégée. Elles permettent de mesurer des changements à venir, mais pas encore
+d’attribuer un effet à ces interventions.
+::::
+
+:::: bullets
+- Scolarité après le primaire
+- Soutien les jours sans pêche ; arrière-pays avant les cyclones
+- Prévention ciblée (Scombridae, gros consommateurs)
+- État de référence : récifs artificiels, cogestion
+- Perspectives : Scombridae, spéciation, lien ménage ; multi-saisons, BACI, biomarqueurs
+::::
+:::::
+::::::
+
+:::::: {.slide .s-end data-title="Conclusion" data-sec="30"}
+<img class="photo" src="figures/photos/beach.jpg" alt="">
+<div class="veil"></div>
+
+::::: pad
+[Conclusion]{.kicker .rise}
+
+:::: answer
+::: {.rise .d1}
+**Dépendance à la pêche** (échelle du village) : pas associée à une vulnérabilité composite plus élevée.
+:::
+
+::: {.rise .d2}
+**Consommation de produits de la mer** : exposition au mercure plus élevée, concentrée dans quelques ménages côtiers, selon les espèces.
+:::
+::::
+
+::: {.thanks .rise .d3}
+Merci · [Misaotra]{}
+:::
+:::::
+
+::::: notes
+:::: speech
+Pour conclure, la mer représente à la fois une ressource essentielle et une source possible de
+risques. Mais la dépendance à la pêche, mesurée à l’échelle du village, ne suffit pas à expliquer la
+vulnérabilité des ménages. Ce sont la nature des activités, le moment des perturbations, les
+capacités d’adaptation et les aliments consommés qui permettent de mieux comprendre leurs
+situations. Je vous remercie de votre attention. Misaotra tompoko.
+::::
+
+:::: bullets
+- Dépendance à la pêche ≠ vulnérabilité composite plus élevée
+- Produits de la mer → mercure, quelques ménages côtiers, selon les espèces
+- Merci · Misaotra · questions
+::::
+:::::
+::::::

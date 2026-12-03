@@ -1,0 +1,13 @@
+# RStudio
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+
+# Fichiers lourds ou générés
+output/audio/
+Claude outputs/
+
+# Système
+.DS_Store
+*~

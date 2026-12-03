@@ -1,0 +1,307 @@
+Madame la Présidente du jury, Mesdames et Messieurs les membres du jury, chers collègues, chers invités, bonjour.
+
+Je vous remercie d'être présents aujourd'hui. Je vais m'efforcer de respecter le temps imparti, un peu comme un pêcheur qui doit rentrer avant que le vent ne se lève.
+
+J'ai l'honneur de vous présenter ma thèse, intitulée « Conditions socio-économiques et risques environnementaux et sanitaires dans les communautés de la baie de Ranobe, sud-ouest de Madagascar ».
+
+Ce travail a été réalisé à l'Institut Halieutique et des Sciences Marines de l'Université de Toliara, sous la direction du Professeur Gildas Todinanahary, la codirection du Professeur Christopher Golden et l'encadrement du Docteur Jacqueline Razanoelisoa. Il s'inscrit dans l'étude HIARA, avec le soutien du projet ARMS Restore, de l'association MAHERY et de la Harvard T.H. Chan School of Public Health.
+
+Dans le monde, plus de 500 millions de personnes bénéficient des récifs coralliens. Or environ trois quarts de ces récifs sont menacés, et leur capacité à fournir des services aurait diminué de moitié depuis les années 1950, avec moins de poissons et de nutriments pour les communautés.
+
+Dans le sud-ouest de Madagascar, la recherche a surtout porté sur la ressource : l'état des récifs, les pêcheries, la gestion.
+
+Les ménages restent moins bien connus. On sait peu de choses sur qui pratique la pêche. Leur vulnérabilité n'a été évaluée qu'à partir de scores d'experts sur quelques villages, ou par la seule capacité adaptative. Leur exposition au mercure n'a pratiquement pas été étudiée. Et ces trois dimensions ont été étudiées séparément, alors qu'elles concernent les mêmes ménages et la même mer.
+
+Que signifie, concrètement, dépendre de la mer ? Rendons-nous dans la baie de Ranobe, au lever du jour.
+
+À Songeritelo, avant l'aube, un pêcheur pousse sa pirogue à l'eau. Ce qu'il rapporte sera en partie vendu, et en partie mangé le soir : la mer est à la fois un revenu et un repas.
+
+Mais certains jours, le vent est trop fort et la pirogue reste sur la plage : ni revenu, ni poisson. Pour tenir, la famille emprunte, vend un animal, réduit ses repas, ou se tourne vers une autre petite activité, quand elle le peut. Ce qu'elle subit, à quel point cela la touche, et ce dont elle dispose pour y faire face : c'est cela, sa vulnérabilité.
+
+D'où une première question : les ménages qui dépendent le plus de la mer sont-ils aussi les plus vulnérables ?
+
+Pour aider ces familles, on mise souvent sur la mer elle-même, par exemple avec les récifs artificiels installés dans la baie.
+
+Ces familles mangent du poisson depuis toujours. Mais personne n'avait mesuré ce que contient leur alimentation, poisson, riz, manioc ou brèdes. Or certains contaminants, comme le mercure, agissent lentement et sans signe visible, surtout chez l'enfant.
+
+D'où une seconde question : cette alimentation les expose-t-elle au mercure au-delà des seuils jugés sûrs ?
+
+Gardez votre intuition en tête : nous y reviendrons à la fin.
+
+La baie de Ranobe se trouve au nord de Toliara, entre les fleuves Manombo et Fiherena. Elle abrite des récifs coralliens et des herbiers marins. Elle est devenue une aire protégée en 2015, gérée par Madagascar National Parks depuis 2025.
+
+Sur la côte vivent des communautés majoritairement Vezo, des pêcheurs, et Masikoro, historiquement agriculteurs, qui exploitent de plus en plus la mer. À une dizaine de kilomètres de la côte, deux villages du rétro-littoral vivent surtout de l'agriculture.
+
+Ma thèse s'inscrit dans le projet ARMS Restore, qui restaure les récifs de la baie avec des structures empilées en calcaire, les ARMS : ce sont les points noirs sur la carte.
+
+Pour mesurer leurs effets sur les populations, nous avons conçu le protocole H IARA, « Health Impact of Artificial Reef Advancement ». Il suit une cohorte de ménages dans le temps, pour évaluer les effets sur la pêche, les moyens de subsistance et la santé.
+
+Dans la baie, trois problèmes pèsent sur ces ménages, et ils sont liés.
+
+D'abord, de plus en plus de pêcheurs pour une ressource qui diminue. La population de la région augmente de 3 à 4 % par an, avec l'arrivée de migrants de l'intérieur, et le rendement par pêcheur et par jour a diminué d'environ moitié entre 1989 et 2009.
+
+Ensuite, les aléas. Le climat est semi-aride, avec des pluies faibles, irrégulières et en diminution. En mer, les vents forts empêchent de sortir, et le blanchissement abîme les coraux.
+
+Enfin, la santé. Le poisson nourrit, mais il peut contenir des contaminants comme le mercure. À Madagascar, les données restent rares.
+
+Ces trois problèmes touchent les mêmes ménages : leurs revenus, leur exposition aux aléas et leur alimentation. Ils ont pourtant été étudiés séparément. Cette thèse propose de les examiner ensemble.
+
+Pour la seconde question, il faut suivre le parcours du mercure.
+
+Il provient de sources naturelles, comme les volcans, et de sources humaines. La première source humaine est l'orpaillage artisanal, environ 38 % des émissions mondiales : le mercure sert à capter l'or, puis il est chauffé et part dans l'air. Vient ensuite la combustion du charbon, environ 21 %.
+
+Le mercure est volatil : il voyage dans l'atmosphère sur de longues distances, puis se dépose dans l'eau. Dans les sédiments, des bactéries le transforment en méthylmercure, sa forme la plus toxique.
+
+Le méthylmercure se concentre ensuite à chaque niveau du réseau trophique, du plancton aux grands prédateurs : c'est la bioamplification. C'est surtout par le poisson qu'il arrive dans l'assiette.
+
+Mais le mercure se dépose aussi sur les sols et passe dans les plantes. C'est pourquoi nous avons aussi analysé le riz, le manioc ou les brèdes.
+
+Pourquoi le mercure, plutôt qu'un autre métal ? Pour quatre raisons.
+
+D'abord, c'est le métal qui se bioamplifie le plus nettement dans les réseaux trophiques aquatiques. Pour une population qui mange du poisson, c'est donc le métal dont l'exposition dépend le plus de cette consommation.
+
+Ensuite, c'est un enjeu de santé majeur : l'OMS le classe parmi les dix substances chimiques les plus préoccupantes. Le méthylmercure est neurotoxique, surtout pour le fœtus et le jeune enfant. Or, dans les villages côtiers, environ un habitant sur deux a moins de 18 ans.
+
+Troisièmement, Madagascar a ratifié en 2015 la Convention de Minamata, et l'orpaillage est répandu dans le pays.
+
+Enfin, aucune donnée n'existait dans la baie. Les mesurer aujourd'hui fournit aussi un état de référence.
+
+Pour relier ces problèmes, la thèse s'appuie sur un cadre commun.
+
+Au centre, la dépendance des ménages à la mer : le chapitre 3 identifie qui pratique la pêche. Cette dépendance s'exerce par deux voies.
+
+La première est celle des revenus, exposés aux aléas climatiques : le chapitre 4 mesure la vulnérabilité selon ses trois composantes, l'exposition, la sensibilité et la capacité adaptative.
+
+La seconde est celle des aliments, qui apportent des nutriments mais peuvent contenir du mercure : le chapitre 5 évalue ce risque.
+
+Les deux voies sont liées : la santé fait partie de la sensibilité, et un problème de santé peut réduire la capacité de travail.
+
+Enfin, le chapitre 6 met ces résultats en regard, et en tire des implications pour la gestion côtière et la santé publique.
+
+Ce cadre conduit à une question centrale : dans quelle mesure la dépendance des ménages à la mer, source de revenus et d'aliments, est-elle associée à leur vulnérabilité socio-économique et à leur exposition à un risque sanitaire d'origine alimentaire ?
+
+Elle se décline en trois objectifs.
+
+Le premier est d'identifier les déterminants de la pêche. Nous faisons l'hypothèse qu'elle est plus fréquente chez les hommes et les Vezo, et moins fréquente chez les plus instruits.
+
+Le deuxième est d'évaluer la vulnérabilité. Nous supposons qu'elle est plus élevée dans les villages les plus dépendants de la pêche, par une exposition plus forte et une capacité adaptative plus faible.
+
+Le troisième est de mesurer l'exposition au mercure. Nous supposons qu'elle est plus élevée sur la côte, et qu'elle augmente avec la consommation de poissons prédateurs.
+
+La question centrale, qui relie les trois, est abordée de manière exploratoire dans la discussion générale.
+
+Voici le chemin qu'il nous reste à parcourir.
+
+Après la méthodologie générale, le premier volet répond à la question : qui dépend de la mer ? Ses résultats servent aux deux volets suivants : la mer comme source de revenus, avec la vulnérabilité, et la mer comme source d'aliments, avec le mercure. Ce sont les deux questions posées en ouverture.
+
+Chaque volet garde sa couleur jusqu'à la fin, un peu comme les amers que les pêcheurs utilisent pour retrouver leur coin de pêche.
+
+Je terminerai par la discussion générale, puis la conclusion et les perspectives.
+
+L'étude porte sur 14 villages : 12 villages côtiers et 2 villages du rétro-littoral, Ranobe et Ankatrakatraky, où la majorité des habitants sont agriculteurs.
+
+Pour comparer les villages côtiers, nous les avons regroupés selon leur dépendance à la pêche, mesurée au recensement : la part des pêcheurs parmi les actifs, de 23 % à 86 %.
+
+Les groupes ont été définis avec la méthode des seuils naturels de Jenks, qui rend les villages d'une même classe aussi semblables que possible. Avec trois classes, elle explique 89 % des différences entre villages.
+
+Nous avons retenu la coupure la plus nette, entre 68 % et 82 % : elle isole les trois villages les plus dépendants de la pêche, Fitsitiky, Songeritelo et Ambotsibotsiky. Avec le rétro-littoral, nous obtenons trois groupes, utilisés aux chapitres 4 et 5.
+
+Les données proviennent de trois composantes, menées dans les mêmes villages de 2022 à 2025.
+
+D'abord, un recensement exhaustif en 2022 : 4 057 ménages et 18 547 personnes, avec un taux de réponse de 89 %.
+
+Ensuite, le suivi trimestriel de la cohorte HIARA, depuis décembre 2022, avec des ménages tirés au sort à partir du recensement. J'en ai utilisé deux jeux de données : les rappels alimentaires de cinq passages, en 2023 et 2024, pour le chapitre 5 ; et, pour le chapitre 4, l'exposition aux aléas sur les quatre passages de 2025, qui couvrent une année complète, avec l'enquête de vulnérabilité d'octobre-novembre 2025, auprès de 445 ménages.
+
+Enfin, en août 2024, nous avons collecté 387 échantillons d'aliments, dont 250 ont été analysés pour le mercure.
+
+Quelques mots sur le terrain et sur ma contribution.
+
+J'ai conçu et testé les formulaires KoboToolbox du recensement et du suivi, formé les assistants de recherche, et réalisé le recensement avec quatre d'entre eux.
+
+Les ménages ont été tirés au sort en public, lors d'une réunion communautaire, puis chaque ménage sélectionné a été visité pour recueillir son consentement. Pour le suivi, j'ai d'abord enquêté avec les assistants, puis je les ai supervisés. J'assure aussi la gestion des données : nettoyage, anonymisation avant partage avec nos collègues de Harvard, et tirage des ménages de remplacement.
+
+Le protocole a été approuvé par le comité d'éthique de la Harvard T.H. Chan School of Public Health et par celui du Ministère de la Santé publique de Madagascar. Nous faisons une restitution des résultats dans les villages chaque année.
+
+Le terrain a aussi posé des difficultés : un sentiment d'injustice chez certains ménages non sélectionnés, une composition des ménages pas toujours simple à saisir, et des refus qui pouvaient en entraîner d'autres.
+
+Pour le premier volet, nous avons réalisé un recensement porte-à-porte dans les 12 villages côtiers, de mars à juin 2022.
+
+Sur 4 554 ménages, 4 057 ont participé, soit 89 % et 18 547 personnes. Nous avons retenu les 9 936 personnes de 13 à 65 ans, 13 ans étant l'âge habituel d'entrée dans la pêche.
+
+Est considérée comme pêcheur toute personne qui pratique la pêche en mer ou à pied. Une régression logistique à effets mixtes relie le fait d'être pêcheur au sexe, à l'appartenance vezo, à l'âge, au statut de résident et à l'éducation, avec un effet aléatoire village, car les habitants d'un même village se ressemblent.
+
+Que nous apprend ce recensement ?
+
+La population est très jeune : sur 100 habitants, 51 ont moins de 18 ans, et seulement 2 ont 65 ans ou plus. L'âge médian est de 17 ans.
+
+Elle est aussi peu scolarisée : selon les villages, 22 à 44 % des personnes n'ont jamais été à l'école, et moins de 2 % ont atteint le lycée. Seuls 30 à 57 % des 3 à 22 ans fréquentent l'école. La rupture se situe après le primaire.
+
+Nous avons recensé 70 activités, regroupées en 9 catégories. Les villages sont classés de la plus forte à la plus faible part de la pêche.
+
+La pêche, en mer ou à pied, domine dans la plupart des villages : plus des trois quarts des activités à Ambotsibotsiky.
+
+À l'autre extrémité, à Mangily, le principal pôle touristique, les services et le commerce dépassent la pêche.
+
+Enfin, les activités sont liées au genre : les hommes représentent 65 % des actifs, mais les femmes sont majoritaires dans les services et le commerce.
+
+Qui pêche, alors ? À droite de la ligne verticale, les caractéristiques associées à une plus forte probabilité d'être pêcheur ; à gauche, à une plus faible.
+
+Le sexe est le facteur le plus fort : la cote est environ 12 fois plus élevée chez les hommes. Elle est 2,5 fois plus élevée chez les Vezo, et augmente d'environ 2 % par année d'âge. Être né au village n'a pas d'effet significatif.
+
+L'éducation est associée à une moindre pratique de la pêche, d'autant plus que le niveau est élevé : moins 16 % pour le primaire, moins 63 % pour le collège, moins 81 % pour le lycée et au-delà.
+
+Enfin, environ 20 % de la variation se situe entre villages : le contexte du village compte.
+
+La première hypothèse est donc étayée : la pratique de la pêche est socialement structurée. Il s'agit d'associations, pas de relations de cause à effet.
+
+Pour le deuxième volet, nous avons mesuré la vulnérabilité de 445 ménages, dans les 14 villages, en octobre-novembre 2025.
+
+Nous avons utilisé l'indice de vulnérabilité des moyens de subsistance, le L V I, dans sa version adaptée au cadre du GIEC. Vingt et un indicateurs sont regroupés en sept composantes, puis en trois facteurs : l'exposition aux perturbations climatiques ; la sensibilité, avec la santé, l'alimentation et l'eau ; et la capacité adaptative, avec le profil socio-démographique, les stratégies de subsistance et les réseaux sociaux. Chaque indicateur va de 0 à 1, 1 étant la situation la plus vulnérable de l'échantillon.
+
+L'exposition a été mesurée à quatre passages en 2025, couvrant ensemble une année complète, saison cyclonique comprise.
+
+L'indice combine les trois facteurs et varie de moins 1 à plus 1. Les trois groupes de villages sont comparés avec des modèles linéaires mixtes, le village en effet aléatoire.
+
+Voici les sept composantes : plus un point est à droite, plus le groupe est vulnérable.
+
+Une seule composante distingue nettement les groupes : le profil socio-démographique. Dans le rétro-littoral, 47 % des ménages sont dirigés par une femme, contre 22 à 35 % sur la côte, et 56 % des chefs de ménage n'ont jamais été scolarisés, contre 17 à 31 %.
+
+Les stratégies de subsistance montrent un effet global, mais aucune paire de groupes ne diffère après correction. Pour les autres composantes, les écarts ne sont pas significatifs une fois le village pris en compte. L'exposition est plus faible en moyenne dans le rétro-littoral, sans être significative ; j'y reviens dans un instant.
+
+Au niveau des trois facteurs du GIEC, aucune différence significative n'apparaît entre les groupes. Le rétro-littoral est en moyenne moins exposé et a la capacité adaptative la plus faible, mais ces écarts ne sont pas statistiquement étayés. L'indice L V I - I P C C reste proche de zéro dans les trois groupes.
+
+Où se situent alors les différences ? Pour l'exposition, les groupes n'expliquent que 16 % de la variance ; les villages d'un même groupe 40 %, et les ménages 44 %. Pour l'indice, les ménages en expliquent deux tiers. Les différences se jouent surtout entre villages et entre ménages.
+
+L'hypothèse H 2 n'est donc pas étayée. Avec 14 villages, ce résultat ne démontre pas pour autant que les groupes sont équivalents.
+
+Regardons l'exposition, passage par passage. Sur la côte, les ménages déclarent des perturbations à chacun des quatre passages, avec une fréquence et une intensité stables.
+
+Dans le rétro-littoral, le profil est différent : forte en janvier et en avril, pendant la saison cyclonique et des pluies, l'exposition chute ensuite. La fréquence passe de 1,78 en janvier à 0,24 en octobre.
+
+Pourtant, l'aléa est semblable : le vent fort est signalé presque partout, et le nombre d'événements ne diffère pas entre groupes. Ce qui change, c'est la façon dont l'aléa atteint les moyens de subsistance. Pour les ménages côtiers, la contrainte la plus fréquente n'est pas un événement extrême, mais les jours répétés où la mer n'est pas accessible.
+
+Nos conclusions dépendent-elles de la façon de mesurer ? Voici d'abord l'analyse principale, avec l'exposition sur l'année.
+
+Sans l'indicateur de dépendance à la pêche, les conclusions ne changent pas.
+
+En revanche, avec une exposition mesurée seulement en octobre, le rétro-littoral apparaîtrait significativement moins exposé et moins vulnérable. Une mesure ponctuelle aurait donc conduit à une autre conclusion. Les deux groupes côtiers restent cependant semblables : même ici, H 2 n'est pas étayée.
+
+Enfin, si l'on compte simplement les événements déclarés, il n'y a plus aucune différence : les aléas sont les mêmes, c'est leur effet qui varie.
+
+D'où deux enseignements : mesurer l'exposition sur un cycle saisonnier complet, et lire les trois facteurs séparément, pas seulement l'indice composite.
+
+Pour le troisième volet, nous avons suivi le mercure de l'aliment jusqu'à l'exposition des ménages.
+
+En août 2024, nous avons collecté 387 échantillons dans les 14 villages : poissons et invertébrés marins, mais aussi céréales, tubercules, légumes, feuilles et viandes. Après lyophilisation, 250 analyses ont été réalisées avec un analyseur direct de mercure, selon la méthode EPA 7473, avec matériaux de référence, blancs et duplicats.
+
+Les concentrations, converties en poids frais, ont été associées à la consommation, mesurée par des rappels alimentaires de 24 heures sur cinq passages et 472 ménages, et au poids de chaque personne.
+
+Nous obtenons l'apport journalier estimé, puis le comparons aux doses hebdomadaires tolérables du JECFA : 1,6 microgramme par kilo et par semaine pour le méthylmercure des produits de la mer, et 4 pour le mercure inorganique des autres aliments. La somme des deux quotients donne l'indice de danger du ménage, le H I. Un H I supérieur ou égal à 1 indique un dépassement potentiel de la dose tolérable.
+
+Premier résultat : le mercure suit un gradient net, du champ à la mer. Chaque point est un échantillon ; la ligne pointillée marque la limite de quantification. Les légumineuses, les fruits, les tubercules et le maïs restent sous cette limite. Le riz et la viande restent faibles, les feuilles vertes sont intermédiaires, et les produits de la mer occupent le haut de l'échelle.
+
+Un aliment se détache : les Scombridae fumés, avec en moyenne 4 847 p p b en poids sec sur quatre échantillons, environ cinquante fois plus que l'aliment suivant.
+
+On note aussi que les poissons herbivores du récif sont moins concentrés que certaines feuilles vertes.
+
+Que mangent les ménages ? La consommation de produits de la mer varie fortement : de 22 à 33 grammes par personne et par jour à Ambalaboy et Amboaboaky, jusqu'à 120 à 131 grammes à Fitsitiky et Andrevo. Elle est très faible dans le rétro-littoral.
+
+Les céréales, surtout le riz, sont consommées en quantités semblables dans tous les villages côtiers, entre 281 et 380 grammes par jour.
+
+Enfin, 77 % de la masse consommée est couverte par nos mesures. Les aliments non mesurés comptent pour zéro : l'exposition est donc plutôt sous-estimée.
+
+Combinons concentrations et consommation. En haut, chaque point est un ménage, le trait la médiane du village, et la ligne pointillée le seuil de 1.
+
+Pour la majorité des ménages, l'indice reste bas, avec une médiane de 0,103. Il est plus faible dans le rétro-littoral que sur la côte, et varie aussi entre villages côtiers, de 0,067 à Ambalaboy à 0,474 à Andrevo.
+
+En bas, la part des ménages au-dessus du seuil : 23 ménages, soit 4,9 %, tous dans sept villages côtiers, jusqu'à 19 % à Andrevo. Pour 20 d'entre eux, le dépassement vient du seul méthylmercure des produits de la mer. Aucun ménage du rétro-littoral ne dépasse le seuil.
+
+Qui sont ces ménages ? Les Scombridae fumés ne représentent que 1,4 % des produits de la mer consommés, mais 75 % du mercure qu'ils apportent. Seuls 12 ménages en ont consommé, et 11 dépassent le seuil.
+
+Sans eux, le nombre de ménages au-dessus du seuil passe de 23 à 12, et l'indice maximal de 43 à environ 2. Les 12 ménages restants consomment beaucoup de produits de la mer, 155 grammes par jour en moyenne contre 29, surtout des Exocoetidae, les poissons volants.
+
+Sans les produits de la mer, aucun ménage ne dépasse le seuil.
+
+L'hypothèse H 3 est donc partiellement étayée. L'exposition est plus élevée sur la côte et augmente avec la consommation de produits de la mer. Mais les dépassements ne viennent pas seulement des prédateurs : près de la moitié s'expliquent par une forte consommation d'Exocoetidae, des poissons planctonophages.
+
+Il faut aussi garder la mesure : 95 % des ménages restent sous le seuil, et un indice supérieur à 1 signale un dépassement de la dose tolérable, pas un effet sanitaire avéré. Le poisson reste une source essentielle de nutriments. Nos résultats plaident donc pour une communication ciblée, sur les espèces les plus contaminées, les grands consommateurs, et en priorité les femmes enceintes et les jeunes enfants, plutôt que pour manger moins de poisson.
+
+Limite importante : les formes chimiques du mercure n'ont pas été mesurées, et les Scombridae n'ont été analysés que fumés, sur quatre échantillons.
+
+Revenons aux deux questions du début.
+
+Les ménages qui dépendent le plus de la mer sont-ils les plus vulnérables ? Pas au sens de l'indice composite. Mais la vulnérabilité ne prend pas la même forme : sur la côte, des perturbations toute l'année ; dans le rétro-littoral, un profil socio-démographique défavorable et des perturbations concentrées pendant la saison cyclonique.
+
+L'alimentation expose-t-elle au mercure au-delà des seuils ? Pour 95 % des ménages, non. Mais 4,9 %, tous côtiers, les dépassent, par les Scombridae fumés ou de grandes quantités de produits de la mer.
+
+Au total, H 1 est étayée, H 2 ne l'est pas, et H 3 l'est partiellement.
+
+D'où notre réponse : la vulnérabilité dépend moins de l'intensité du lien à la mer que de sa nature.
+
+Que recouvre cette nature du lien à la mer ? Quatre éléments ressortent.
+
+Le calendrier des aléas : toute l'année sur la côte, concentré pendant la saison cyclonique dans le rétro-littoral. Les espèces et les quantités consommées, qui déterminent l'exposition au mercure. L'éducation, le facteur transversal le plus constant. Et le village, une échelle importante de variation dans les trois volets.
+
+Cette réponse n'aurait pas pu être obtenue avec un seul volet. Seul, le chapitre 4 conduirait à conclure que la dépendance à la pêche ne rend pas plus vulnérable ; le chapitre 5 montre pourtant un risque que l'indice ne mesure pas. À l'inverse, le chapitre 5 seul pourrait conduire à recommander de manger moins de poisson, en oubliant qu'il est aussi une source de revenus et de nutriments.
+
+Les bénéfices et les risques de la mer ne se superposent pas : c'est pour cela qu'il fallait les étudier ensemble. Ce rapprochement est fait à l'échelle des villages, et non ménage par ménage.
+
+Sur le plan conceptuel, ces résultats invitent à préciser le cadre de vulnérabilité du GIEC sur trois points.
+
+Premièrement, décrire l'exposition par ses effets sur les moyens de subsistance, et la mesurer sur un cycle saisonnier complet.
+
+Deuxièmement, lire l'exposition, la sensibilité et la capacité adaptative séparément, en complément du score composite.
+
+Troisièmement, examiner la qualité sanitaire des aliments en parallèle de la vulnérabilité, dans une approche One Health.
+
+Plus largement, les liens à la mer, revenus, nutriments et exposition, ne varient pas ensemble.
+
+Un dernier élément concerne l'avenir de la zone. Le projet Vara Mada, anciennement projet Toliara, prévoit d'exploiter les sables minéralisés du gisement de Ranobe, avec une route d'accès et un port d'exportation à Andaboy. Suspendu en 2019, sa suspension a été levée fin 2024, mais la décision finale d'investissement n'est pas encore prise.
+
+Je reste prudent, car ce n'était pas l'objet de la thèse. Les sables minéralisés ne sont pas une source reconnue de mercure. Un tel projet peut en revanche modifier l'usage des terres, les apports sédimentaires, la fréquentation du littoral, et peut-être les revenus et les migrations. Ce sont des hypothèses à tester.
+
+L'apport de la thèse est concret : les concentrations, la consommation et la vulnérabilité ont été mesurées avant le projet. Elles constituent un état de référence pour suivre l'évolution de la situation.
+
+Plusieurs choix renforcent ces résultats : un recensement exhaustif, des modèles mixtes qui tiennent compte du village, une exposition suivie sur une année avec des analyses de sensibilité, et un risque calculé avec la consommation et le poids de chaque personne.
+
+Ce travail a aussi des limites. La principale : les trois jeux de données datent de 2022, 2024 et 2025, et pas toujours des mêmes ménages ; les liens entre chapitres sont donc établis à l'échelle du village. Le petit nombre de villages limite aussi la puissance des comparaisons. Chaque volet a enfin ses limites propres : des associations au chapitre 3 ; des scores relatifs et une seule année au chapitre 4 ; au chapitre 5, le mercure total, quatre échantillons de Scombridae et environ un quart des aliments non mesurés.
+
+Ce qui est solide : la variation entre villages, le profil du rétro-littoral, l'exposition plus élevée sur la côte et le rôle de l'éducation. Ce qui reste incertain : la part exacte des ménages au-dessus du seuil.
+
+Sous réserve de ces limites, nous proposons des pistes d'action, à discuter avec les gestionnaires de l'aire protégée, les organisations, les communes et les services de santé.
+
+D'abord, favoriser la scolarité après le primaire, et associer les pêcheurs et les femmes qui pratiquent la pêche à pied aux décisions de gestion.
+
+Ensuite, aider les ménages à traverser les jours sans pêche, par l'épargne, des activités complémentaires et une information météo fiable ; en tenir compte dans la conception des fermetures et des réserves ; renforcer la capacité adaptative du rétro-littoral ; et améliorer l'accès à l'eau potable.
+
+Pour le mercure, cibler la prévention sur certaines espèces et sur les grands consommateurs, sans décourager la consommation de produits de la mer.
+
+Enfin, utiliser ces données comme état de référence pour suivre les récifs artificiels et la cogestion.
+
+L'échelle d'action dépend de la dimension visée : le village pour l'exposition et l'eau, le ménage pour le profil et les stratégies de subsistance.
+
+Pour conclure, la mer est à la fois une ressource et une voie d'exposition, et la participation à la pêche, seule, ne suffit pas à caractériser la vulnérabilité.
+
+La dépendance à la pêche n'est pas associée à une vulnérabilité composite plus élevée ; la consommation de produits de la mer est associée à une exposition au mercure plus élevée, concentrée dans peu de ménages côtiers.
+
+Cette thèse apporte trois contributions : un état de référence exhaustif des villages recensés ; une application du L V I - I P C C à l'échelle des ménages, avec une exposition suivie sur un an ; et une évaluation étendue du mercure dans les aliments locaux.
+
+Préserver les écosystèmes marins tout en soutenant les communautés suppose de prendre ces dimensions ensemble, sans réduire les situations locales à un indicateur unique.
+
+Ce travail ouvre plusieurs perspectives.
+
+À court terme, consolider l'évaluation du mercure : Scombridae frais et fumés, aliments non encore analysés, spéciation du mercure, et relier les trois jeux de données ménage par ménage.
+
+À moyen terme, mesurer le L V I à plusieurs saisons et années ; évaluer les récifs artificiels et la cogestion avec un dispositif avant-après et contrôle-impact ; utiliser des biomarqueurs et une approche bénéfice-risque ; identifier l'origine du mercure ; et élargir à d'autres contaminants.
+
+À long terme, étudier les flux entre côte et rétro-littoral, construire des scénarios, et étendre l'approche à d'autres sites de l'océan Indien occidental.
+
+Cela suppose un partage des données, des capacités d'analyse à Madagascar et une collaboration entre disciplines.
+
+Je tiens à remercier les membres du jury d'avoir accepté d'évaluer ce travail.
+
+Je remercie mon directeur de thèse, le Professeur Gildas Todinanahary, le Docteur Jacqueline Razanoelisoa, et le Professeur Christopher Golden, ainsi que le projet ARMS Restore et l'association MAHERY.
+
+Ma gratitude va surtout aux habitants des villages de la baie de Ranobe, ainsi qu'aux assistants de recherche, à l'équipe de Reef Doctor et au laboratoire de Harvard. Enfin, merci à ma famille.
+
+Misaotra tompoko. Je vous remercie de votre attention, et je suis prêt à répondre à vos questions.
