@@ -1,27 +1,28 @@
 DISCOURS DE SOUTENANCE · BAIE DE RANOBE
-(version raccourcie · une seule couverture)
+(4518 mots · ≈ 32 min à 140 mots/min)
 
-=== Diapo 1 · Couverture (134 mots, 1 min 00 s) ===
+=== Diapo 01 · Couverture (103 mots) ===
 
-Madame la Présidente du jury, Mesdames et Messieurs les membres du jury, chers collègues, chers invités, bonjour.
-
-Je vous remercie d'être présents aujourd'hui. Je vais m'efforcer de respecter le temps imparti, un peu comme un pêcheur qui doit rentrer avant que le vent ne se lève.
+Madame la Présidente du jury, Mesdames et Messieurs les membres du jury, chers invités,
 
 J'ai l'honneur de vous présenter ma thèse, intitulée « Conditions socio-économiques et risques environnementaux et sanitaires dans les communautés de la baie de Ranobe, sud-ouest de Madagascar ».
 
-Ce travail a été réalisé à l'Institut Halieutique et des Sciences Marines de l'Université de Toliara, sous la direction du Professeur Gildas Todinanahary, la codirection du Professeur Christopher Golden et l'encadrement du Docteur Jacqueline Razanoelisoa. Il s'inscrit dans l'étude HIARA, avec le soutien du projet ARMS Restore, de l'association MAHERY et de la Harvard T.H. Chan School of Public Health.
+Ce travail a été réalisé à l'IHSM, sous la direction du Professeur Gildas Todinanahary, la codirection du Professeur Christopher Golden et l'encadrement du Docteur Jacqueline Razanoelisoa. 
 
-=== Diapo 3 · Ce que l'on sait, ce qui manque (148 mots, 1 min 08 s) ===
+Cette thèse s’inscrit dans le protocol d'étude HIARA  dont je vais expliquer après, avec le soutien du projet ARMS Restore, de l’association MAHERY et du Golden Lab de Harvard T.H. Chan School of Public Health.
+
+=== Diapo 03 · Ce que l'on sait, ce qui manque (150 mots) ===
 
 Dans le monde, plus de 500 millions de personnes bénéficient des récifs coralliens. Or environ trois quarts de ces récifs sont menacés, et leur capacité à fournir des services aurait diminué de moitié depuis les années 1950, avec moins de poissons et de nutriments pour les communautés.
 
 Dans le sud-ouest de Madagascar, la recherche a surtout porté sur la ressource : l'état des récifs, les pêcheries, la gestion.
 
-Les ménages restent moins bien connus. On sait peu de choses sur qui pratique la pêche. Leur vulnérabilité n'a été évaluée qu'à partir de scores d'experts sur quelques villages, ou par la seule capacité adaptative. Leur exposition au mercure n'a pratiquement pas été étudiée. Et ces trois dimensions ont été étudiées séparément, alors qu'elles concernent les mêmes ménages et la même mer.
+Les ménages restent moins bien connus. On sait peu de choses sur qui pratique la pêche. Leur vulnérabilité n'a été évaluée qu'à partir d'une études dans quelques villages seulement. Leur exposition au mercure n'a pratiquement pas été étudiée. 
+Même si certaines partie de ces trois dimensions ont été étudiées, ils ont été étudiées séparément, alors qu'elles concernent les mêmes ménages et la même ressource.
 
 Que signifie, concrètement, dépendre de la mer ? Rendons-nous dans la baie de Ranobe, au lever du jour.
 
-=== Diapo 4 · Accroche : une journée dans la baie (208 mots, 1 min 34 s) ===
+=== Diapo 04 · Accroche : une journée dans la baie (208 mots) ===
 
 À Songeritelo, avant l'aube, un pêcheur pousse sa pirogue à l'eau. Ce qu'il rapporte sera en partie vendu, et en partie mangé le soir : la mer est à la fois un revenu et un repas.
 
@@ -37,17 +38,17 @@ D'où une seconde question : cette alimentation les expose-t-elle au mercure au-
 
 Gardez votre intuition en tête : nous y reviendrons à la fin.
 
-=== Diapo 5 · La baie de Ranobe : récifs et communautés (154 mots, 1 min 11 s) ===
+=== Diapo 05 · La baie de Ranobe : récifs et communautés (176 mots) ===
 
 La baie de Ranobe se trouve au nord de Toliara, entre les fleuves Manombo et Fiherena. Elle abrite des récifs coralliens et des herbiers marins. Elle est devenue une aire protégée en 2015, gérée par Madagascar National Parks depuis 2025.
 
-Sur la côte vivent des communautés majoritairement Vezo, des pêcheurs, et Masikoro, historiquement agriculteurs, qui exploitent de plus en plus la mer. À une dizaine de kilomètres de la côte, deux villages du rétro-littoral vivent surtout de l'agriculture.
+Sur la côte vivent des communautés majoritairement Vezo et Masikoro qui exploitent de plus en plus la mer. À une dizaine de kilomètres de la côte, deux villages du rétro-littoral vivent surtout de l'agriculture.
 
-Ma thèse s'inscrit dans le projet ARMS Restore, qui restaure les récifs de la baie avec des structures empilées en calcaire, les ARMS : ce sont les points noirs sur la carte.
+Ma thèse s'inscrit dans le cadre du projet ARMS Restore, qui vise à restaurer les récifs coralliens de la baie de Ranobe à l'aide de structures artificielles en calcaire, appelées ARMS. Ces structures sont conçues pour recréer des habitats favorables à la colonisation par les organismes marins et contribuer ainsi à la restauration de la biodiversité récifale.
 
-Pour mesurer leurs effets sur les populations, nous avons conçu le protocole HIARA, « Health Impact of Artificial Reef Advancement ». Il suit une cohorte de ménages dans le temps, pour évaluer les effets sur la pêche, les moyens de subsistance et la santé.
+Pour mesurer leurs effets sur les populations, nous avons conçu le protocole d'étude HIARA, « Health Impact of Artificial Reef Advancement ». Il suit une cohorte de ménages dans le temps, pour évaluer les effets sur la pêche, les moyens de subsistance et la santé.
 
-=== Diapo 6 · Trois problèmes imbriqués (140 mots, 1 min 05 s) ===
+=== Diapo 06 · Trois problèmes imbriqués (140 mots) ===
 
 Dans la baie, trois problèmes pèsent sur ces ménages, et ils sont liés.
 
@@ -59,31 +60,7 @@ Enfin, la santé. Le poisson nourrit, mais il peut contenir des contaminants com
 
 Ces trois problèmes touchent les mêmes ménages : leurs revenus, leur exposition aux aléas et leur alimentation. Ils ont pourtant été étudiés séparément. Cette thèse propose de les examiner ensemble.
 
-=== Diapo 7 · Sources et parcours du mercure (148 mots, 1 min 08 s) ===
-
-Pour la seconde question, il faut suivre le parcours du mercure.
-
-Il provient de sources naturelles, comme les volcans, et de sources humaines. La première source humaine est l'orpaillage artisanal, environ 38 % des émissions mondiales : le mercure sert à capter l'or, puis il est chauffé et part dans l'air. Vient ensuite la combustion du charbon, environ 21 %.
-
-Le mercure est volatil : il voyage dans l'atmosphère sur de longues distances, puis se dépose dans l'eau. Dans les sédiments, des bactéries le transforment en méthylmercure, sa forme la plus toxique.
-
-Le méthylmercure se concentre ensuite à chaque niveau du réseau trophique, du plancton aux grands prédateurs : c'est la bioamplification. C'est surtout par le poisson qu'il arrive dans l'assiette.
-
-Mais le mercure se dépose aussi sur les sols et passe dans les plantes. C'est pourquoi nous avons aussi analysé le riz, le manioc ou les brèdes.
-
-=== Diapo 8 · Pourquoi le mercure ? (124 mots, 0 min 58 s) ===
-
-Pourquoi le mercure, plutôt qu'un autre métal ? Pour quatre raisons.
-
-D'abord, c'est le métal qui se bioamplifie le plus nettement dans les réseaux trophiques aquatiques. Pour une population qui mange du poisson, c'est donc le métal dont l'exposition dépend le plus de cette consommation.
-
-Ensuite, c'est un enjeu de santé majeur : l'OMS le classe parmi les dix substances chimiques les plus préoccupantes. Le méthylmercure est neurotoxique, surtout pour le fœtus et le jeune enfant. Or, dans les villages côtiers, environ un habitant sur deux a moins de 18 ans.
-
-Troisièmement, Madagascar a ratifié en 2015 la Convention de Minamata, et l'orpaillage est répandu dans le pays.
-
-Enfin, aucune donnée n'existait dans la baie. Les mesurer aujourd'hui fournit aussi un état de référence.
-
-=== Diapo 9 · Le cadre intégrateur (131 mots, 1 min 01 s) ===
+=== Diapo 07 · Le cadre intégrateur (131 mots) ===
 
 Pour relier ces problèmes, la thèse s'appuie sur un cadre commun.
 
@@ -97,7 +74,7 @@ Les deux voies sont liées : la santé fait partie de la sensibilité, et un pro
 
 Enfin, le chapitre 6 met ces résultats en regard, et en tire des implications pour la gestion côtière et la santé publique.
 
-=== Diapo 10 · Question centrale, objectifs et hypothèses (149 mots, 1 min 09 s) ===
+=== Diapo 08 · Question centrale, objectifs et hypothèses (149 mots) ===
 
 Ce cadre conduit à une question centrale : dans quelle mesure la dépendance des ménages à la mer, source de revenus et d'aliments, est-elle associée à leur vulnérabilité socio-économique et à leur exposition à un risque sanitaire d'origine alimentaire ?
 
@@ -111,7 +88,7 @@ Le troisième est de mesurer l'exposition au mercure. Nous supposons qu'elle est
 
 La question centrale, qui relie les trois, est abordée de manière exploratoire dans la discussion générale.
 
-=== Diapo 11 · Plan de la présentation (95 mots, 0 min 46 s) ===
+=== Diapo 09 · Plan de la présentation (95 mots) ===
 
 Voici le chemin qu'il nous reste à parcourir.
 
@@ -121,7 +98,7 @@ Chaque volet garde sa couleur jusqu'à la fin, un peu comme les amers que les p�
 
 Je terminerai par la discussion générale, puis la conclusion et les perspectives.
 
-=== Diapo 12 · Zone d'étude : 14 villages, trois groupes (134 mots, 1 min 02 s) ===
+=== Diapo 10 · Zone d'étude : 14 villages, trois groupes (134 mots) ===
 
 L'étude porte sur 14 villages : 12 villages côtiers et 2 villages du rétro-littoral, Ranobe et Ankatrakatraky, où la majorité des habitants sont agriculteurs.
 
@@ -131,7 +108,7 @@ Les groupes ont été définis avec la méthode des seuils naturels de Jenks, qu
 
 Nous avons retenu la coupure la plus nette, entre 68 % et 82 % : elle isole les trois villages les plus dépendants de la pêche, Fitsitiky, Songeritelo et Ambotsibotsiky. Avec le rétro-littoral, nous obtenons trois groupes, utilisés aux chapitres 4 et 5.
 
-=== Diapo 13 · Dispositif 2022–2025 (128 mots, 1 min 00 s) ===
+=== Diapo 11 · Dispositif 2022–2025 (128 mots) ===
 
 Les données proviennent de trois composantes, menées dans les mêmes villages de 2022 à 2025.
 
@@ -141,7 +118,7 @@ Ensuite, le suivi trimestriel de la cohorte HIARA, depuis décembre 2022, avec d
 
 Enfin, en août 2024, nous avons collecté 387 échantillons d'aliments, dont 250 ont été analysés pour le mercure.
 
-=== Diapo 14 · Éthique, restitution et ma contribution (167 mots, 1 min 17 s) ===
+=== Diapo 12 · Éthique, restitution et ma contribution (167 mots) ===
 
 Quelques mots sur le terrain et sur ma contribution.
 
@@ -153,7 +130,7 @@ Le protocole a été approuvé par le comité d'éthique de la Harvard T.H. Chan
 
 Le terrain a aussi posé des difficultés : un sentiment d'injustice chez certains ménages non sélectionnés, une composition des ménages pas toujours simple à saisir, et des refus qui pouvaient en entraîner d'autres.
 
-=== Diapo 15 · Ch. 3 · Méthode : recensement et modèle mixte (109 mots, 0 min 52 s) ===
+=== Diapo 13 · Ch. 3 · Méthode : recensement et modèle mixte (109 mots) ===
 
 Pour le premier volet, nous avons réalisé un recensement porte-à-porte dans les 12 villages côtiers, de mars à juin 2022.
 
@@ -161,7 +138,7 @@ Sur 4 554 ménages, 4 057 ont participé, soit 89 % et 18 547 personnes. Nous av
 
 Est considérée comme pêcheur toute personne qui pratique la pêche en mer ou à pied. Une régression logistique à effets mixtes relie le fait d'être pêcheur au sexe, à l'appartenance vezo, à l'âge, au statut de résident et à l'éducation, avec un effet aléatoire village, car les habitants d'un même village se ressemblent.
 
-=== Diapo 16 · Ch. 3 · Une population jeune, peu scolarisée (81 mots, 0 min 40 s) ===
+=== Diapo 14 · Ch. 3 · Une population jeune, peu scolarisée (81 mots) ===
 
 Que nous apprend ce recensement ?
 
@@ -169,7 +146,7 @@ La population est très jeune : sur 100 habitants, 51 ont moins de 18 ans, et se
 
 Elle est aussi peu scolarisée : selon les villages, 22 à 44 % des personnes n'ont jamais été à l'école, et moins de 2 % ont atteint le lycée. Seuls 30 à 57 % des 3–22 ans fréquentent l'école. La rupture se situe après le primaire.
 
-=== Diapo 17 · Ch. 3 · Les activités par village (90 mots, 0 min 44 s) ===
+=== Diapo 15 · Ch. 3 · Les activités par village (90 mots) ===
 
 Nous avons recensé 70 activités, regroupées en 9 catégories. Les villages sont classés de la plus forte à la plus faible part de la pêche.
 
@@ -179,7 +156,7 @@ La pêche, en mer ou à pied, domine dans la plupart des villages : plus des tro
 
 Enfin, les activités sont liées au genre : les hommes représentent 65 % des actifs, mais les femmes sont majoritaires dans les services et le commerce.
 
-=== Diapo 18 · Ch. 3 · Déterminants de la pêche (152 mots, 1 min 10 s) ===
+=== Diapo 16 · Ch. 3 · Déterminants de la pêche (152 mots) ===
 
 Qui pêche, alors ? À droite de la ligne verticale, les caractéristiques associées à une plus forte probabilité d'être pêcheur ; à gauche, à une plus faible.
 
@@ -191,7 +168,7 @@ Enfin, environ 20 % de la variation se situe entre villages : le contexte du vil
 
 La première hypothèse est donc étayée : la pratique de la pêche est socialement structurée. Il s'agit d'associations, pas de relations de cause à effet.
 
-=== Diapo 19 · Ch. 4 · Méthode : LVI-IPCC (146 mots, 1 min 08 s) ===
+=== Diapo 17 · Ch. 4 · Méthode : LVI-IPCC (146 mots) ===
 
 Pour le deuxième volet, nous avons mesuré la vulnérabilité de 445 ménages, dans les 14 villages, en octobre–novembre 2025.
 
@@ -201,7 +178,7 @@ L'exposition a été mesurée à quatre passages en 2025, couvrant ensemble une 
 
 L'indice combine les trois facteurs et varie de moins 1 à plus 1. Les trois groupes de villages sont comparés avec des modèles linéaires mixtes, le village en effet aléatoire.
 
-=== Diapo 20 · Ch. 4 · Les sept composantes (115 mots, 0 min 54 s) ===
+=== Diapo 18 · Ch. 4 · Les sept composantes (115 mots) ===
 
 Voici les sept composantes : plus un point est à droite, plus le groupe est vulnérable.
 
@@ -209,7 +186,7 @@ Une seule composante distingue nettement les groupes : le profil socio-démograp
 
 Les stratégies de subsistance montrent un effet global, mais aucune paire de groupes ne diffère après correction. Pour les autres composantes, les écarts ne sont pas significatifs une fois le village pris en compte. L'exposition est plus faible en moyenne dans le rétro-littoral, sans être significative ; j'y reviens dans un instant.
 
-=== Diapo 21 · Ch. 4 · Facteurs du GIEC et LVI-IPCC (117 mots, 0 min 55 s) ===
+=== Diapo 19 · Ch. 4 · Facteurs du GIEC et LVI-IPCC (117 mots) ===
 
 Au niveau des trois facteurs du GIEC, aucune différence significative n'apparaît entre les groupes. Le rétro-littoral est en moyenne moins exposé et a la capacité adaptative la plus faible, mais ces écarts ne sont pas statistiquement étayés. L'indice LVI-IPCC reste proche de zéro dans les trois groupes.
 
@@ -217,7 +194,7 @@ Où se situent alors les différences ? Pour l'exposition, les groupes n'expliqu
 
 L'hypothèse H2 n'est donc pas étayée. Avec 14 villages, ce résultat ne démontre pas pour autant que les groupes sont équivalents.
 
-=== Diapo 22 · Ch. 4 · Le calendrier de l'exposition (118 mots, 0 min 56 s) ===
+=== Diapo 20 · Ch. 4 · Le calendrier de l'exposition (118 mots) ===
 
 Regardons l'exposition, passage par passage. Sur la côte, les ménages déclarent des perturbations à chacun des quatre passages, avec une fréquence et une intensité stables.
 
@@ -225,7 +202,7 @@ Dans le rétro-littoral, le profil est différent : forte en janvier et en avril
 
 Pourtant, l'aléa est semblable : le vent fort est signalé presque partout, et le nombre d'événements ne diffère pas entre groupes. Ce qui change, c'est la façon dont l'aléa atteint les moyens de subsistance. Pour les ménages côtiers, la contrainte la plus fréquente n'est pas un événement extrême, mais les jours répétés où la mer n'est pas accessible.
 
-=== Diapo 23 · Ch. 4 · Scénarios de mesure (interactif) (117 mots, 0 min 55 s) ===
+=== Diapo 21 · Ch. 4 · Scénarios de mesure (interactif) (117 mots) ===
 
 Nos conclusions dépendent-elles de la façon de mesurer ? Voici d'abord l'analyse principale, avec l'exposition sur l'année.
 
@@ -237,7 +214,7 @@ Enfin, si l'on compte simplement les événements déclarés, il n'y a plus aucu
 
 D'où deux enseignements : mesurer l'exposition sur un cycle saisonnier complet, et lire les trois facteurs séparément, pas seulement l'indice composite.
 
-=== Diapo 24 · Ch. 5 · Méthode : de l'aliment à l'indice de danger (164 mots, 1 min 15 s) ===
+=== Diapo 22 · Ch. 5 · Méthode : de l'aliment à l'indice de danger (164 mots) ===
 
 Pour le troisième volet, nous avons suivi le mercure de l'aliment jusqu'à l'exposition des ménages.
 
@@ -247,7 +224,7 @@ Les concentrations, converties en poids frais, ont été associées à la consom
 
 Nous obtenons l'apport journalier estimé, puis le comparons aux doses hebdomadaires tolérables du JECFA : 1,6 microgramme par kilo et par semaine pour le méthylmercure des produits de la mer, et 4 pour le mercure inorganique des autres aliments. La somme des deux quotients donne l'indice de danger du ménage, le HI. Un HI supérieur ou égal à 1 indique un dépassement potentiel de la dose tolérable.
 
-=== Diapo 25 · Ch. 5 · Un gradient du champ à la mer (107 mots, 0 min 51 s) ===
+=== Diapo 23 · Ch. 5 · Un gradient du champ à la mer (107 mots) ===
 
 Premier résultat : le mercure suit un gradient net, du champ à la mer. Chaque point est un échantillon ; la ligne pointillée marque la limite de quantification. Les légumineuses, les fruits, les tubercules et le maïs restent sous cette limite. Le riz et la viande restent faibles, les feuilles vertes sont intermédiaires, et les produits de la mer occupent le haut de l'échelle.
 
@@ -255,7 +232,7 @@ Un aliment se détache : les Scombridae fumés, avec en moyenne 4 847 ppb en poi
 
 On note aussi que les poissons herbivores du récif sont moins concentrés que certaines feuilles vertes.
 
-=== Diapo 26 · Ch. 5 · Ce que mangent les ménages (92 mots, 0 min 44 s) ===
+=== Diapo 24 · Ch. 5 · Ce que mangent les ménages (92 mots) ===
 
 Que mangent les ménages ? La consommation de produits de la mer varie fortement : de 22 à 33 grammes par personne et par jour à Ambalaboy et Amboaboaky, jusqu'à 120 à 131 grammes à Fitsitiky et Andrevo. Elle est très faible dans le rétro-littoral.
 
@@ -263,7 +240,7 @@ Les céréales, surtout le riz, sont consommées en quantités semblables dans t
 
 Enfin, 77 % de la masse consommée est couverte par nos mesures. Les aliments non mesurés comptent pour zéro : l'exposition est donc plutôt sous-estimée.
 
-=== Diapo 27 · Ch. 5 · Exposition et risque par village (111 mots, 0 min 53 s) ===
+=== Diapo 25 · Ch. 5 · Exposition et risque par village (111 mots) ===
 
 Combinons concentrations et consommation. En haut, chaque point est un ménage, le trait la médiane du village, et la ligne pointillée le seuil de 1.
 
@@ -271,7 +248,7 @@ Pour la majorité des ménages, l'indice reste bas, avec une médiane de 0,103. 
 
 En bas, la part des ménages au-dessus du seuil : 23 ménages, soit 4,9 %, tous dans sept villages côtiers, jusqu'à 19 % à Andrevo. Pour 20 d'entre eux, le dépassement vient du seul méthylmercure des produits de la mer. Aucun ménage du rétro-littoral ne dépasse le seuil.
 
-=== Diapo 28 · Ch. 5 · Scénario : avec ou sans Scombridae (interactif) (96 mots, 0 min 46 s) ===
+=== Diapo 26 · Ch. 5 · Scénario : avec ou sans Scombridae (interactif) (96 mots) ===
 
 Qui sont ces ménages ? Les Scombridae fumés ne représentent que 1,4 % des produits de la mer consommés, mais 75 % du mercure qu'ils apportent. Seuls 12 ménages en ont consommé, et 11 dépassent le seuil.
 
@@ -279,7 +256,7 @@ Sans eux, le nombre de ménages au-dessus du seuil passe de 23 à 12, et l'indic
 
 Sans les produits de la mer, aucun ménage ne dépasse le seuil.
 
-=== Diapo 29 · Ch. 5 · Un risque ciblé, un aliment essentiel (144 mots, 1 min 07 s) ===
+=== Diapo 27 · Ch. 5 · Un risque ciblé, un aliment essentiel (144 mots) ===
 
 L'hypothèse H3 est donc partiellement étayée. L'exposition est plus élevée sur la côte et augmente avec la consommation de produits de la mer. Mais les dépassements ne viennent pas seulement des prédateurs : près de la moitié s'expliquent par une forte consommation d'Exocoetidae, des poissons planctonophages.
 
@@ -287,7 +264,7 @@ Il faut aussi garder la mesure : 95 % des ménages restent sous le seuil, et un 
 
 Limite importante : les formes chimiques du mercure n'ont pas été mesurées, et les Scombridae n'ont été analysés que fumés, sur quatre échantillons.
 
-=== Diapo 30 · Ch. 6 · Réponse à la question centrale (125 mots, 0 min 59 s) ===
+=== Diapo 28 · Ch. 6 · Réponse à la question centrale (125 mots) ===
 
 Revenons aux deux questions du début.
 
@@ -299,7 +276,7 @@ Au total, H1 est étayée, H2 ne l'est pas, et H3 l'est partiellement.
 
 D'où notre réponse : la vulnérabilité dépend moins de l'intensité du lien à la mer que de sa nature.
 
-=== Diapo 31 · Ch. 6 · La nature du lien à la mer (164 mots, 1 min 15 s) ===
+=== Diapo 29 · Ch. 6 · La nature du lien à la mer (164 mots) ===
 
 Que recouvre cette nature du lien à la mer ? Quatre éléments ressortent.
 
@@ -309,7 +286,7 @@ Cette réponse n'aurait pas pu être obtenue avec un seul volet. Seul, le chapit
 
 Les bénéfices et les risques de la mer ne se superposent pas : c'est pour cela qu'il fallait les étudier ensemble. Ce rapprochement est fait à l'échelle des villages, et non ménage par ménage.
 
-=== Diapo 32 · Ch. 6 · Apports conceptuels (69 mots, 0 min 35 s) ===
+=== Diapo 30 · Ch. 6 · Apports conceptuels (84 mots) ===
 
 Sur le plan conceptuel, ces résultats invitent à préciser le cadre de vulnérabilité du GIEC sur trois points.
 
@@ -321,7 +298,7 @@ Troisièmement, examiner la qualité sanitaire des aliments en parallèle de la 
 
 Plus largement, les liens à la mer, revenus, nutriments et exposition, ne varient pas ensemble.
 
-=== Diapo 33 · Ch. 6 · Le projet Vara Mada (137 mots, 1 min 04 s) ===
+=== Diapo 31 · Ch. 6 · Le projet Vara Mada (137 mots) ===
 
 Un dernier élément concerne l'avenir de la zone. Le projet Vara Mada, anciennement projet Toliara, prévoit d'exploiter les sables minéralisés du gisement de Ranobe, avec une route d'accès et un port d'exportation à Andaboy. Suspendu en 2019, sa suspension a été levée fin 2024, mais la décision finale d'investissement n'est pas encore prise.
 
@@ -329,7 +306,7 @@ Je reste prudent, car ce n'était pas l'objet de la thèse. Les sables minérali
 
 L'apport de la thèse est concret : les concentrations, la consommation et la vulnérabilité ont été mesurées avant le projet. Elles constituent un état de référence pour suivre l'évolution de la situation.
 
-=== Diapo 34 · Ch. 6 · Robustesse et limites (170 mots, 1 min 18 s) ===
+=== Diapo 32 · Ch. 6 · Robustesse et limites (170 mots) ===
 
 Plusieurs choix renforcent ces résultats : un recensement exhaustif, des modèles mixtes qui tiennent compte du village, une exposition suivie sur une année avec des analyses de sensibilité, et un risque calculé avec la consommation et le poids de chaque personne.
 
@@ -337,7 +314,7 @@ Ce travail a aussi des limites. La principale : les trois jeux de données daten
 
 Ce qui est solide : la variation entre villages, le profil du rétro-littoral, l'exposition plus élevée sur la côte et le rôle de l'éducation. Ce qui reste incertain : la part exacte des ménages au-dessus du seuil.
 
-=== Diapo 35 · Ch. 6 · Recommandations (160 mots, 1 min 14 s) ===
+=== Diapo 33 · Ch. 6 · Recommandations (160 mots) ===
 
 Sous réserve de ces limites, nous proposons des pistes d'action, à discuter avec les gestionnaires de l'aire protégée, les organisations, les communes et les services de santé.
 
@@ -351,7 +328,7 @@ Enfin, utiliser ces données comme état de référence pour suivre les récifs 
 
 L'échelle d'action dépend de la dimension visée : le village pour l'exposition et l'eau, le ménage pour le profil et les stratégies de subsistance.
 
-=== Diapo 36 · Ch. 6 · Conclusion (130 mots, 1 min 01 s) ===
+=== Diapo 34 · Ch. 6 · Conclusion (130 mots) ===
 
 Pour conclure, la mer est à la fois une ressource et une voie d'exposition, et la participation à la pêche, seule, ne suffit pas à caractériser la vulnérabilité.
 
@@ -361,7 +338,7 @@ Cette thèse apporte trois contributions : un état de référence exhaustif des
 
 Préserver les écosystèmes marins tout en soutenant les communautés suppose de prendre ces dimensions ensemble, sans réduire les situations locales à un indicateur unique.
 
-=== Diapo 37 · Ch. 6 · Perspectives (117 mots, 0 min 55 s) ===
+=== Diapo 35 · Ch. 6 · Perspectives (117 mots) ===
 
 Ce travail ouvre plusieurs perspectives.
 
@@ -373,7 +350,7 @@ Ce travail ouvre plusieurs perspectives.
 
 Cela suppose un partage des données, des capacités d'analyse à Madagascar et une collaboration entre disciplines.
 
-=== Diapo 38 · Remerciements · Misaotra (91 mots, 0 min 44 s) ===
+=== Diapo 36 · Remerciements · Misaotra (91 mots) ===
 
 Je tiens à remercier les membres du jury d'avoir accepté d'évaluer ce travail.
 

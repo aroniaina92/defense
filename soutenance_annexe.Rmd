@@ -1,0 +1,187 @@
+---
+title: "Soutenance de thèse · Diapositives complémentaires"
+lang: fr
+output:
+  html_document:
+    template: assets/template_soutenance.html
+    self_contained: true
+    theme: null
+    highlight: null
+    mathjax: null
+    section_divs: false
+---
+
+<!--
+=====================================================================
+ DIAPOSITIVES COMPLÉMENTAIRES · SOUTENANCE · BAIE DE RANOBE
+ Préparées pour la soutenance mais retirées de la présentation principale
+ faute de temps. À ouvrir seulement en réponse à une question.
+ Rendu : rmarkdown::render("soutenance_annexe.Rmd", output_dir = "output")
+=====================================================================
+-->
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = FALSE, message = FALSE, warning = FALSE)
+```
+
+<!-- ##################################################################
+     DIAPO A0 · Page d'introduction des diapositives complémentaires
+     ################################################################## -->
+:::::: {.slide .s-annexe data-ch="1" data-sub="Complément" data-title="Diapositives complémentaires" data-sec="15"}
+::::: pad
+<div class="kicker rise">Diapositives complémentaires</div>
+<h2 class="rise d1">Le mercure&nbsp;: <span>parcours et choix du contaminant</span></h2>
+<p class="axp rise d2">Préparées pour la soutenance, non présentées faute de temps.</p>
+<ol class="axl rise d3"><li>Sources et parcours du mercure</li><li>Pourquoi le mercure plutôt qu'un autre métal&nbsp;?</li></ol>
+:::::
+
+::::: notes
+:::: speech
+Pour répondre à votre question, j'avais préparé deux diapositives sur le mercure, que je n'ai pas présentées faute de temps.
+::::
+
+:::: bullets
+- À ouvrir seulement en réponse à une question sur le mercure (sources, parcours, choix du contaminant)
+::::
+:::::
+::::::
+
+<!-- ##################################################################
+     DIAPO A1 · Sources et parcours du mercure
+     148 mots · ≈ 1 min 08 s
+     ################################################################## -->
+:::::: {.slide .s-hg data-ch="1" data-sub="Problématique" data-title="Sources et parcours du mercure" data-sec="68"}
+::::: pad
+<div class="kicker rise">Contexte · le mercure</div>
+<h2 class="rise d1">Sources et parcours <span>du mercure</span></h2>
+
+<svg class="cycle rise d2" viewBox="0 0 1440 580" role="img" aria-label="Cycle du mercure : émission, transport atmosphérique, dépôt, méthylation dans les sédiments, bioamplification dans le réseau trophique, assiette">
+<defs>
+<linearGradient id="hgsea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cfe6ea"/><stop offset="1" stop-color="#a9d0d8"/></linearGradient>
+<marker id="hgarr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7d939b"/></marker>
+</defs>
+<rect x="0" y="300" width="1440" height="200" fill="url(#hgsea)"/>
+<path d="M0 300c40-6 80 6 120 0s80-6 120 0 80 6 120 0 80-6 120 0 80 6 120 0 80-6 120 0 80 6 120 0 80-6 120 0 80 6 120 0 80-6 120 0 80 6 120 0 80-6 120 0" fill="none" stroke="#7fb8c2" stroke-width="2"/>
+<rect x="0" y="500" width="1440" height="80" fill="#d9cdb8"/>
+<path d="M0 300h330l20-10V300z" fill="#e7dcc7"/>
+<rect x="0" y="240" width="340" height="62" fill="#e7dcc7"/>
+<rect x="1110" y="240" width="330" height="62" fill="#e7dcc7"/>
+<g class="st st1">
+<path d="M40 242 L95 150 L115 150 L170 242 Z" fill="#8d7f72"/><path d="M95 150l10-12 10 12z" style="fill:var(--c5)"/>
+<rect x="232" y="186" width="20" height="56" fill="#6f7f86"/><rect x="258" y="206" width="56" height="36" fill="#93a5ac"/>
+<circle class="hg0" r="6"><animateMotion dur="5s" repeatCount="indefinite" path="M105 140 C 140 80, 260 50, 420 40"/></circle>
+<circle class="hg0" r="6"><animateMotion dur="5s" begin="-1.6s" repeatCount="indefinite" path="M242 180 C 280 100, 360 60, 500 44"/></circle>
+<circle class="hg0" r="6"><animateMotion dur="5s" begin="-3.2s" repeatCount="indefinite" path="M105 140 C 160 70, 300 50, 460 36"/></circle>
+<text x="105" y="284" class="lbl" text-anchor="middle">naturelles</text>
+<text x="275" y="284" class="lbl" text-anchor="middle">humaines</text>
+<text x="350" y="176" class="lbl b">Sources humaines :</text>
+<text x="350" y="208" class="lbl s">orpaillage ≈ 38 %,</text>
+<text x="350" y="238" class="lbl s">charbon ≈ 21 %</text>
+</g>
+<g class="st st2 frag">
+<path d="M440 46 H 780" stroke="#9fb2b8" stroke-width="2" stroke-dasharray="6 8" fill="none" marker-end="url(#hgarr)"/>
+<circle class="hg0" r="6"><animateMotion dur="4s" repeatCount="indefinite" path="M440 46 H 840 C 870 60, 880 160, 880 300"/></circle>
+<circle class="hg2" r="6"><animateMotion dur="4s" begin="-1.3s" repeatCount="indefinite" path="M520 46 H 820 C 850 80, 850 180, 855 300"/></circle>
+<circle class="hg2" r="6"><animateMotion dur="4s" begin="-2.6s" repeatCount="indefinite" path="M600 46 H 900 C 920 90, 925 200, 925 300"/></circle>
+<text x="540" y="96" class="lbl b">Hg⁰ : métal liquide et volatil,</text>
+<text x="540" y="128" class="lbl">transporté dans l'atmosphère</text>
+<text x="945" y="230" class="lbl">dépôt (Hg²⁺)</text>
+<path transform="translate(40,28)" d="M800 176c-22 0-30-26-8-34 4-22 36-26 46-8 16-12 44-2 40 18 20 4 18 24 0 24z" fill="#dfe8ea" stroke="#9fb2b8" stroke-width="2"/><path d="M855 222 v60 M890 222 v60 M925 222 v60" stroke="#7fa7b2" stroke-width="3" stroke-linecap="round" stroke-dasharray="10 8"/>
+</g>
+<g class="st st3 frag">
+<circle cx="560" cy="532" r="7" class="bac"/><circle cx="600" cy="546" r="7" class="bac"/><circle cx="640" cy="530" r="7" class="bac"/>
+<path d="M610 520 C 640 460, 760 420, 890 402" style="stroke:var(--c5)" stroke-width="2.5" stroke-dasharray="6 7" fill="none" marker-end="url(#hgarr)"/><circle class="mehg" r="6"><animateMotion dur="3.5s" repeatCount="indefinite" path="M610 520 C 640 460, 760 420, 905 400"/></circle>
+<text x="40" y="530" class="lbl b">Bactéries des sédiments :</text>
+<text x="40" y="564" class="lbl">Hg²⁺ → méthylmercure (MeHg)</text>
+</g>
+<g class="st st4 frag">
+<g class="chain">
+<circle cx="910" cy="400" r="14" class="pl"/><circle cx="916" cy="398" r="4" class="mehg"/>
+<path d="M990 400c18-18 52-18 70 0-18 18-52 18-70 0zm70 0l16-12v24z" class="fish"/><circle cx="1015" cy="398" r="4" class="mehg"/><circle cx="1030" cy="404" r="4" class="mehg"/>
+<path d="M1110 390c30-34 104-34 134 0-30 34-104 34-134 0zm134 0l26-22v44z" class="fish big"/><circle cx="1140" cy="384" r="5" class="mehg"/><circle cx="1160" cy="396" r="5" class="mehg"/><circle cx="1180" cy="384" r="5" class="mehg"/><circle cx="1200" cy="396" r="5" class="mehg"/><circle cx="1220" cy="388" r="5" class="mehg"/>
+<path d="M928 400 H 980" stroke="#7d939b" stroke-width="3" marker-end="url(#hgarr)"/><path d="M1078 398 H 1104" stroke="#7d939b" stroke-width="3" marker-end="url(#hgarr)"/>
+</g>
+<text x="900" y="460" class="lbl b">plancton → petit poisson → prédateur</text>
+<text x="900" y="492" class="lbl">la concentration augmente à chaque niveau</text>
+<path d="M1260 350 C 1290 320, 1320 300, 1330 262" stroke="#7d939b" stroke-width="3" fill="none" marker-end="url(#hgarr)"/>
+<ellipse cx="1350" cy="236" rx="56" ry="14" fill="#fff" stroke="#7d939b" stroke-width="3"/><path d="M1320 230c10-12 40-12 50 0" fill="none" style="stroke:var(--c5)" stroke-width="4"/>
+<text x="1350" y="200" class="lbl b" text-anchor="middle">assiette</text>
+</g>
+<g class="st st5 frag">
+<path transform="translate(380,-14)" d="M800 176c-22 0-30-26-8-34 4-22 36-26 46-8 16-12 44-2 40 18 20 4 18 24 0 24z" fill="#dfe8ea" stroke="#9fb2b8" stroke-width="2"/>
+<path d="M1165 176 v26 M1195 176 v26 M1225 176 v26" stroke="#7fa7b2" stroke-width="3" stroke-linecap="round" stroke-dasharray="8 7"/>
+<circle class="hg2" r="6"><animateMotion dur="2.6s" repeatCount="indefinite" path="M1182 172 V 262"/></circle>
+<circle class="hg2" r="6"><animateMotion dur="2.6s" begin="-1.3s" repeatCount="indefinite" path="M1214 172 V 262"/></circle>
+<path d="M1140 240 v-34 M1140 226 l-12-12 M1140 218 l12-14 M1172 240 v-40 M1172 224 l-13-13 M1172 214 l13-15 M1204 240 v-32 M1204 226 l-12-10 M1204 218 l12-12 M1236 240 v-38 M1236 226 l-13-12 M1236 214 l13-14" stroke="#5f8f4e" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M1248 232 H 1286" stroke="#7d939b" stroke-width="3" marker-end="url(#hgarr)"/>
+<text x="1080" y="40" class="lbl b">Dépôt sur les sols :</text>
+<text x="1080" y="72" class="lbl">riz, manioc, brèdes…</text>
+</g>
+</svg>
+<div class="hgsrc rise d3">Sources : UNEP, 2019 ; Díez, 2009 ; Sunderland et Tumpney, 2013</div>
+:::::
+
+::::: notes
+:::: speech
+Pour la seconde question, il faut suivre le parcours du mercure.
+
+Il provient de sources naturelles, comme les volcans, et de sources humaines. La première source humaine est l'orpaillage artisanal, environ 38 % des émissions mondiales : le mercure sert à capter l'or, puis il est chauffé et part dans l'air. Vient ensuite la combustion du charbon, environ 21 %.
+
+Le mercure est volatil : il voyage dans l'atmosphère sur de longues distances, puis se dépose dans l'eau. Dans les sédiments, des bactéries le transforment en méthylmercure, sa forme la plus toxique.
+
+Le méthylmercure se concentre ensuite à chaque niveau du réseau trophique, du plancton aux grands prédateurs : c'est la bioamplification. C'est surtout par le poisson qu'il arrive dans l'assiette.
+
+Mais le mercure se dépose aussi sur les sols et passe dans les plantes. C'est pourquoi nous avons aussi analysé le aliments terrestre.
+::::
+
+:::: bullets
+- Sources **naturelles** (volcans, roches) et **humaines** : orpaillage ≈ **38 %**, charbon ≈ **21 %** (UNEP, 2019)
+- **Orpaillage** = extraction artisanale de l'or ; mercure + minerai → amalgame chauffé → le mercure s'évapore (→)
+- **Hg⁰** : seul métal liquide, volatil → transport atmosphérique → dépôt (**Hg²⁺**) (→)
+- Bactéries des sédiments → **méthylmercure** (→)
+- **Bioamplification** : plancton → petit poisson → prédateur → **assiette** (→)
+- Aussi par les **sols** → plantes (riz, manioc, brèdes) : exposition = **toute l'alimentation** (Sunderland et Tumpney, 2013)
+::::
+:::::
+::::::
+
+<!-- ##################################################################
+     DIAPO A2 · Pourquoi le mercure ?
+     124 mots · ≈ 0 min 58 s
+     ################################################################## -->
+:::::: {.slide .s-why data-ch="1" data-sub="Problématique" data-title="Pourquoi le mercure ?" data-sec="58"}
+::::: pad
+<div class="kicker rise">Contexte · le mercure</div>
+<h2 class="rise d1">Pourquoi le mercure plutôt qu'un autre métal&nbsp;?</h2>
+
+<div class="why">
+<div class="wc frag"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 6 L42 40 H6 Z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><path d="M14 30h20M18 22h12" stroke="currentColor" stroke-width="3"/><circle cx="24" cy="14" r="2.5" fill="currentColor"/></svg><div><b>Il se bioamplifie</b><span>contrairement au cadmium, au plomb, au cuivre, au nickel et au zinc ; l'arsenic des produits de la mer est peu toxique</span><i>Lavoie et al., 2013 ; Cardwell et al., 2013 ; EFSA, 2012</i></div></div>
+<div class="wc frag"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="13" r="7" fill="none" stroke="currentColor" stroke-width="3"/><path d="M10 42c0-9 6-15 14-15s14 6 14 15" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg><div><b>Un enjeu de santé majeur</b><span>parmi les 10 substances les plus préoccupantes (OMS) ; neurotoxique pour le fœtus et le jeune enfant ; dans la baie, environ un habitant sur deux a moins de 18 ans</span><i>WHO, 2024 ; Chapitre 3</i></div></div>
+<div class="wc frag"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="10" y="6" width="28" height="36" rx="3" fill="none" stroke="currentColor" stroke-width="3"/><path d="M17 17h14M17 25h14M17 33h8" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg><div><b>Un cadre international</b><span>Convention de Minamata, ratifiée par Madagascar en 2015 ; l'orpaillage, qui utilise du mercure, est répandu dans le pays</span><i>Minamata Convention ; planetGOLD</i></div></div>
+<div class="wc frag"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="21" cy="21" r="12" fill="none" stroke="currentColor" stroke-width="3"/><path d="M30 30l10 10" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><path d="M16 21h10" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg><div><b>Aucune donnée dans la baie</b><span>ni sur les aliments, ni sur l'exposition des ménages : un état de référence, avant d'éventuels changements</span></div></div>
+</div>
+:::::
+
+::::: notes
+:::: speech
+Pourquoi le mercure, plutôt qu'un autre métal ? Pour quatre raisons.
+
+D'abord, c'est le métal qui se bioamplifie le plus nettement dans les réseaux trophiques aquatiques. Pour une population qui mange du poisson, c'est donc le métal dont l'exposition dépend le plus de cette consommation.
+
+Ensuite, c'est un enjeu de santé majeur : l'OMS le classe parmi les dix substances chimiques les plus préoccupantes. Le méthylmercure est neurotoxique, surtout pour le fœtus et le jeune enfant. Or, dans les villages côtiers, environ un habitant sur deux a moins de 18 ans.
+
+Troisièmement, Madagascar a ratifié en 2015 la Convention de Minamata, et l'orpaillage est répandu dans le pays.
+
+Enfin, aucune donnée n'existait dans la baie. Les mesurer aujourd'hui fournit aussi un état de référence.
+::::
+
+:::: bullets
+- Quatre raisons (→)
+- **Bioamplification** : Cd, Pb, Cu, Ni, Zn ne se bioamplifient pas ; arsenic marin peu toxique (→)
+- **Santé** : top 10 OMS ; neurotoxique (fœtus, jeune enfant) ; ~1 habitant sur 2 < 18 ans (→)
+- **Cadre international** : Minamata, ratifiée en 2015 ; orpaillage répandu (→)
+- **Aucune donnée** dans la baie → état de référence
+::::
+:::::
+::::::
+

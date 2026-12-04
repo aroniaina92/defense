@@ -1,16 +1,17 @@
-Madame la Présidente du jury, Mesdames et Messieurs les membres du jury, chers collègues, chers invités, bonjour.
-
-Je vous remercie d'être présents aujourd'hui. Je vais m'efforcer de respecter le temps imparti, un peu comme un pêcheur qui doit rentrer avant que le vent ne se lève.
+Madame la Présidente du jury, Mesdames et Messieurs les membres du jury, chers invités,
 
 J'ai l'honneur de vous présenter ma thèse, intitulée « Conditions socio-économiques et risques environnementaux et sanitaires dans les communautés de la baie de Ranobe, sud-ouest de Madagascar ».
 
-Ce travail a été réalisé à l'Institut Halieutique et des Sciences Marines de l'Université de Toliara, sous la direction du Professeur Gildas Todinanahary, la codirection du Professeur Christopher Golden et l'encadrement du Docteur Jacqueline Razanoelisoa. Il s'inscrit dans l'étude HIARA, avec le soutien du projet ARMS Restore, de l'association MAHERY et de la Harvard T.H. Chan School of Public Health.
+Ce travail a été réalisé à l'IHSM, sous la direction du Professeur Gildas Todinanahary, la codirection du Professeur Christopher Golden et l'encadrement du Docteur Jacqueline Razanoelisoa. 
+
+Cette thèse s’inscrit dans le protocol d'étude HIARA  dont je vais expliquer après, avec le soutien du projet ARMS Restore, de l’association MAHERY et du Golden Lab de Harvard T.H. Chan School of Public Health.
 
 Dans le monde, plus de 500 millions de personnes bénéficient des récifs coralliens. Or environ trois quarts de ces récifs sont menacés, et leur capacité à fournir des services aurait diminué de moitié depuis les années 1950, avec moins de poissons et de nutriments pour les communautés.
 
 Dans le sud-ouest de Madagascar, la recherche a surtout porté sur la ressource : l'état des récifs, les pêcheries, la gestion.
 
-Les ménages restent moins bien connus. On sait peu de choses sur qui pratique la pêche. Leur vulnérabilité n'a été évaluée qu'à partir de scores d'experts sur quelques villages, ou par la seule capacité adaptative. Leur exposition au mercure n'a pratiquement pas été étudiée. Et ces trois dimensions ont été étudiées séparément, alors qu'elles concernent les mêmes ménages et la même mer.
+Les ménages restent moins bien connus. On sait peu de choses sur qui pratique la pêche. Leur vulnérabilité n'a été évaluée qu'à partir d'une études dans quelques villages seulement. Leur exposition au mercure n'a pratiquement pas été étudiée. 
+Même si certaines partie de ces trois dimensions ont été étudiées, ils ont été étudiées séparément, alors qu'elles concernent les mêmes ménages et la même ressource.
 
 Que signifie, concrètement, dépendre de la mer ? Rendons-nous dans la baie de Ranobe, au lever du jour.
 
@@ -30,11 +31,11 @@ Gardez votre intuition en tête : nous y reviendrons à la fin.
 
 La baie de Ranobe se trouve au nord de Toliara, entre les fleuves Manombo et Fiherena. Elle abrite des récifs coralliens et des herbiers marins. Elle est devenue une aire protégée en 2015, gérée par Madagascar National Parks depuis 2025.
 
-Sur la côte vivent des communautés majoritairement Vezo, des pêcheurs, et Masikoro, historiquement agriculteurs, qui exploitent de plus en plus la mer. À une dizaine de kilomètres de la côte, deux villages du rétro-littoral vivent surtout de l'agriculture.
+Sur la côte vivent des communautés majoritairement Vezo et Masikoro qui exploitent de plus en plus la mer. À une dizaine de kilomètres de la côte, deux villages du rétro-littoral vivent surtout de l'agriculture.
 
-Ma thèse s'inscrit dans le projet ARMS Restore, qui restaure les récifs de la baie avec des structures empilées en calcaire, les ARMS : ce sont les points noirs sur la carte.
+Ma thèse s'inscrit dans le cadre du projet ARMS Restore, qui vise à restaurer les récifs coralliens de la baie de Ranobe à l'aide de structures artificielles en calcaire, appelées ARMS. Ces structures sont conçues pour recréer des habitats favorables à la colonisation par les organismes marins et contribuer ainsi à la restauration de la biodiversité récifale.
 
-Pour mesurer leurs effets sur les populations, nous avons conçu le protocole H IARA, « Health Impact of Artificial Reef Advancement ». Il suit une cohorte de ménages dans le temps, pour évaluer les effets sur la pêche, les moyens de subsistance et la santé.
+Pour mesurer leurs effets sur les populations, nous avons conçu le protocole d'étude HIARA, « Health Impact of Artificial Reef Advancement ». Il suit une cohorte de ménages dans le temps, pour évaluer les effets sur la pêche, les moyens de subsistance et la santé.
 
 Dans la baie, trois problèmes pèsent sur ces ménages, et ils sont liés.
 
@@ -45,26 +46,6 @@ Ensuite, les aléas. Le climat est semi-aride, avec des pluies faibles, irrégul
 Enfin, la santé. Le poisson nourrit, mais il peut contenir des contaminants comme le mercure. À Madagascar, les données restent rares.
 
 Ces trois problèmes touchent les mêmes ménages : leurs revenus, leur exposition aux aléas et leur alimentation. Ils ont pourtant été étudiés séparément. Cette thèse propose de les examiner ensemble.
-
-Pour la seconde question, il faut suivre le parcours du mercure.
-
-Il provient de sources naturelles, comme les volcans, et de sources humaines. La première source humaine est l'orpaillage artisanal, environ 38 % des émissions mondiales : le mercure sert à capter l'or, puis il est chauffé et part dans l'air. Vient ensuite la combustion du charbon, environ 21 %.
-
-Le mercure est volatil : il voyage dans l'atmosphère sur de longues distances, puis se dépose dans l'eau. Dans les sédiments, des bactéries le transforment en méthylmercure, sa forme la plus toxique.
-
-Le méthylmercure se concentre ensuite à chaque niveau du réseau trophique, du plancton aux grands prédateurs : c'est la bioamplification. C'est surtout par le poisson qu'il arrive dans l'assiette.
-
-Mais le mercure se dépose aussi sur les sols et passe dans les plantes. C'est pourquoi nous avons aussi analysé le riz, le manioc ou les brèdes.
-
-Pourquoi le mercure, plutôt qu'un autre métal ? Pour quatre raisons.
-
-D'abord, c'est le métal qui se bioamplifie le plus nettement dans les réseaux trophiques aquatiques. Pour une population qui mange du poisson, c'est donc le métal dont l'exposition dépend le plus de cette consommation.
-
-Ensuite, c'est un enjeu de santé majeur : l'OMS le classe parmi les dix substances chimiques les plus préoccupantes. Le méthylmercure est neurotoxique, surtout pour le fœtus et le jeune enfant. Or, dans les villages côtiers, environ un habitant sur deux a moins de 18 ans.
-
-Troisièmement, Madagascar a ratifié en 2015 la Convention de Minamata, et l'orpaillage est répandu dans le pays.
-
-Enfin, aucune donnée n'existait dans la baie. Les mesurer aujourd'hui fournit aussi un état de référence.
 
 Pour relier ces problèmes, la thèse s'appuie sur un cadre commun.
 

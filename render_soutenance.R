@@ -16,6 +16,13 @@ rmarkdown::render("soutenance.Rmd",
                   quiet       = TRUE)
 message("HTML : output/soutenance.html")
 
+# 1b. Diapositives complémentaires (non présentées, en réserve pour les questions)
+rmarkdown::render("soutenance_annexe.Rmd",
+                  output_file = "soutenance_annexe.html",
+                  output_dir  = "output",
+                  quiet       = TRUE)
+message("HTML : output/soutenance_annexe.html")
+
 # 2. PDF : diapositives 16:9 et guide de l'orateur A4
 #    (paquet pagedown + Google Chrome ou Microsoft Edge)
 if (requireNamespace("pagedown", quietly = TRUE)) {
@@ -27,6 +34,11 @@ if (requireNamespace("pagedown", quietly = TRUE)) {
                          wait = 3, options = opts)
   pagedown::chrome_print(paste0(url, "#guide"),
                          output = "output/soutenance_guide_orateur.pdf",
+                         wait = 3, options = opts)
+  html2 <- normalizePath("output/soutenance_annexe.html", winslash = "/")
+  url2  <- paste0(if (.Platform$OS.type == "windows") "file:///" else "file://", html2)
+  pagedown::chrome_print(paste0(url2, "#print"),
+                         output = "output/soutenance_annexe_diapositives.pdf",
                          wait = 3, options = opts)
   message("PDF : output/soutenance_diapositives.pdf et output/soutenance_guide_orateur.pdf")
 } else {

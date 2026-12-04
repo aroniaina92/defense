@@ -63,19 +63,19 @@ knitr::opts_chunk$set(echo = FALSE, message = FALSE, warning = FALSE)
 
 ::::: notes
 :::: speech
-Madame la Présidente du jury, Mesdames et Messieurs les membres du jury, chers collègues, chers invités, bonjour.
-
-Je vous remercie d'être présents aujourd'hui. Je vais m'efforcer de respecter le temps imparti, un peu comme un pêcheur qui doit rentrer avant que le vent ne se lève.
+Madame la Présidente du jury, Mesdames et Messieurs les membres du jury, chers invités,
 
 J'ai l'honneur de vous présenter ma thèse, intitulée « Conditions socio-économiques et risques environnementaux et sanitaires dans les communautés de la baie de Ranobe, sud-ouest de Madagascar ».
 
-Ce travail a été réalisé à l'Institut Halieutique et des Sciences Marines de l'Université de Toliara, sous la direction du Professeur Gildas Todinanahary, la codirection du Professeur Christopher Golden et l'encadrement du Docteur Jacqueline Razanoelisoa. Il s'inscrit dans l'étude HIARA, avec le soutien du projet ARMS Restore, de l'association MAHERY et de la Harvard T.H. Chan School of Public Health.
+Ce travail a été réalisé à l'IHSM, sous la direction du Professeur Gildas Todinanahary, la codirection du Professeur Christopher Golden et l'encadrement du Docteur Jacqueline Razanoelisoa. 
+
+Cette thèse a été financée par le projet ARMS Restore, par MAHERY, ou Madagascar Health and Environmental Research, et par le Golden Lab de l'Université de Harvard.
 ::::
 
 :::: bullets
 - Saluer **Madame la Présidente**, le jury, les invités ; **remercier** ; « rentrer avant que le vent ne se lève »
 - Titre de la thèse (le lire lentement)
-- IH.SM · direction, codirection, encadrement · **étude HIARA**
+- IH.SM · direction, codirection, encadrement · **HIARA study protocol**
 - Soutiens : ARMS Restore · MAHERY · Harvard T.H. Chan
 - Accroche : dépendre de la mer pour **gagner sa vie** et pour **se nourrir**
 - Transition : « … situer ce travail dans un contexte plus large »
@@ -117,13 +117,13 @@ Ce travail a été réalisé à l'Institut Halieutique et des Sciences Marines d
 
 ::::: notes
 :::: speech
-Madame la Présidente du jury, Mesdames et Messieurs les membres du jury, chers collègues, chers invités, bonjour.
-
-Je vous remercie d'être présents aujourd'hui. Je vais m'efforcer de respecter le temps imparti, un peu comme un pêcheur qui doit rentrer avant que le vent ne se lève.
+Madame la Présidente du jury, Mesdames et Messieurs les membres du jury, chers invités,
 
 J'ai l'honneur de vous présenter ma thèse, intitulée « Conditions socio-économiques et risques environnementaux et sanitaires dans les communautés de la baie de Ranobe, sud-ouest de Madagascar ».
 
-Ce travail a été réalisé à l'Institut Halieutique et des Sciences Marines de l'Université de Toliara, sous la direction du Professeur Gildas Todinanahary, la codirection du Professeur Christopher Golden et l'encadrement du Docteur Jacqueline Razanoelisoa. Il s'inscrit dans l'étude HIARA, avec le soutien du projet ARMS Restore, de l'association MAHERY et de la Harvard T.H. Chan School of Public Health.
+Ce travail a été réalisé à l'IHSM, sous la direction du Professeur Gildas Todinanahary, la codirection du Professeur Christopher Golden et l'encadrement du Docteur Jacqueline Razanoelisoa. 
+
+Cette thèse a été financée par le projet ARMS Restore, par MAHERY, ou Madagascar Health and Environmental Research, et par le Golden Lab de l'Université de Harvard.
 ::::
 
 :::: bullets
@@ -147,32 +147,34 @@ Ce travail a été réalisé à l'Institut Halieutique et des Sciences Marines d
 <div class="kicker rise">Contexte · ce que l'on sait, ce qui manque</div>
 <h2 class="rise d1">Des récifs très étudiés, <span>des ménages encore peu connus</span></h2>
 
-<div class="cols3">
-<div class="c world rise d2">
-<div class="ch">Dans le monde</div>
-<div class="stat"><b>&gt; 500 millions</b><span>de personnes bénéficient des récifs</span><i>Wilkinson, 2008</i></div>
-<div class="stat"><b>≈ 75 %</b><span>des récifs sont menacés</span><i>Burke et al., 2011</i></div>
-<div class="stat"><b>≈ ½</b><span>de leurs services perdus depuis 1950</span><i>Eddy et al., 2021</i></div>
-<div class="stat"><b>moins</b><span>de poissons et de nutriments</span><i>Mellin et al., 2022</i></div>
+<span class="frag gk g1"></span><span class="frag gk g2"></span>
+<div class="gw rise d2">
+<div class="gwh">Dans le monde</div>
+<div class="gst"><svg viewBox="-12 -26 130 52" class="gi ppl"><g transform="translate(0,0)"><g class="pop" style="--d:0.00s"><g><circle cx="0" cy="-15" r="6"/><path d="M-9 14v-14a9 9 0 0 1 18 0v14z"/></g></g></g><g transform="translate(26,0)"><g class="pop" style="--d:0.12s"><g><circle cx="0" cy="-15" r="6"/><path d="M-9 14v-14a9 9 0 0 1 18 0v14z"/></g></g></g><g transform="translate(52,0)"><g class="pop" style="--d:0.24s"><g><circle cx="0" cy="-15" r="6"/><path d="M-9 14v-14a9 9 0 0 1 18 0v14z"/></g></g></g><g transform="translate(78,0)"><g class="pop" style="--d:0.36s"><g><circle cx="0" cy="-15" r="6"/><path d="M-9 14v-14a9 9 0 0 1 18 0v14z"/></g></g></g><g transform="translate(104,0)"><g class="pop" style="--d:0.48s"><g><circle cx="0" cy="-15" r="6"/><path d="M-9 14v-14a9 9 0 0 1 18 0v14z"/></g></g></g></svg><div><b>&gt;&nbsp;500 millions</b><span>de personnes bénéficient des récifs</span><i>Wilkinson, 2008</i></div></div>
+<div class="gst"><svg viewBox="0 0 120 120" class="gi don"><circle cx="60" cy="60" r="44" class="tr"/><circle cx="60" cy="60" r="44" class="vl" pathLength="100"/><text x="60" y="69" text-anchor="middle">75&thinsp;%</text></svg><div><b>≈&nbsp;75&nbsp;%</b><span>des récifs sont menacés</span><i>Burke et al., 2011</i></div></div>
+<div class="gst"><svg viewBox="0 0 130 90" class="gi dec"><line x1="8" y1="78" x2="124" y2="78" class="ax"/><line x1="8" y1="78" x2="8" y2="6" class="ax"/><line x1="8" y1="14" x2="124" y2="14" class="ref"/><path d="M8 14 C40 18 70 34 120 46" class="ln" pathLength="100"/><circle cx="120" cy="46" r="6" class="pt"/></svg><div><b>≈&nbsp;½</b><span>des services perdus depuis 1950</span><i>Eddy et al., 2021</i></div></div>
+<div class="gst"><svg viewBox="-30 -40 160 80" class="gi fsh"><g transform="translate(10,-14)"><path d="M-24 0c10-12 28-12 38 0c-10 12-28 12-38 0zM14 0l12-9v18z"/></g><g transform="translate(72,-14)" class="fd"><path d="M-24 0c10-12 28-12 38 0c-10 12-28 12-38 0zM14 0l12-9v18z"/></g><g transform="translate(40,18)" class="fd2"><path d="M-24 0c10-12 28-12 38 0c-10 12-28 12-38 0zM14 0l12-9v18z"/></g></svg><div><b>moins</b><span>de poissons et de nutriments</span><i>Mellin et al., 2022</i></div></div>
 </div>
-<div class="c known frag">
-<div class="ch">Dans le sud-ouest de Madagascar, la recherche a surtout porté sur <b>la ressource</b></div>
-<ul>
-<li>l'état des récifs <i>Harris et al., 2010</i></li>
-<li>les pêcheries <i>Brenier et al., 2012 ; Ranaivomanana et al., 2023</i></li>
-<li>la gestion et la gouvernance <i>Belle et al., 2009 ; Augustave, 2019</i></li>
-</ul>
+<div class="bal">
+<div class="bh">Dans le sud-ouest de Madagascar, la recherche a surtout porté sur…</div>
+<div class="post"></div><div class="base"></div><div class="pivot"></div>
+<div class="beam"></div>
+<div class="pan pl"><i class="str"></i><div class="pb">
+<div class="pt">la ressource</div>
+<div class="ricons">
+<div class="rr"><svg viewBox="-30 -30 60 60"><path d="M0 26V-4M0 6L-14-10M-14-10V-24M-14-10L-22-16M0 0L14-14M14-14V-26M14-14L24-20M0-4V-20" class="cor"/></svg><div><b>récifs</b><div class="ct">Harris et al., 2010</div></div></div>
+<div class="rr"><svg viewBox="-34 -30 68 60"><path d="M-30 10h60l-10 14h-40z" class="bt"/><path d="M0 10V-26L20 4H0" class="sl"/></svg><div><b>pêcheries</b><div class="ct">Brenier et al., 2012 ; Ranaivomanana et al., 2023</div></div></div>
+<div class="rr"><svg viewBox="-30 -30 60 60"><circle cx="-14" cy="-10" r="7" class="pp"/><circle cx="14" cy="-10" r="7" class="pp"/><circle cx="0" cy="-16" r="7" class="pp"/><path d="M-26 22a12 12 0 0 1 24 0zM2 22a12 12 0 0 1 24 0zM-12 16a12 12 0 0 1 24 0z" class="pp"/></svg><div><b>gestion</b><div class="ct">Belle et al., 2009 ; Augustave, 2019</div></div></div>
+</div></div></div>
+<div class="pan pr"><i class="str"></i><div class="pb">
+<div class="pt">les ménages</div>
+<div class="dims">
+<div class="dm k3"><i></i><div><b>qui pêche&nbsp;?</b><div class="st">peu de données</div></div></div>
+<div class="dm k4"><i></i><div><b>vulnérabilité</b><div class="st">quelques villages</div><div class="ct">Cochrane et al., 2019 ; Carter, 2024</div></div></div>
+<div class="dm k5"><i></i><div><b>mercure</b><div class="st">inexploré</div></div></div>
+</div></div></div>
 </div>
-<div class="c gaps frag">
-<div class="ch">… et moins sur <b>les ménages qui en dépendent</b></div>
-<ul>
-<li class="k3">qui pêche : peu de données par ménage</li>
-<li class="k4">leur vulnérabilité : scores d'experts ou seule capacité adaptative <i>Cochrane et al., 2019 ; Carter, 2024</i></li>
-<li class="k5">leur exposition au mercure : inexplorée</li>
-</ul>
-<div class="apart">trois dimensions étudiées <b>séparément</b></div>
-</div>
-</div>
+
 :::::
 
 ::::: notes
@@ -181,7 +183,8 @@ Dans le monde, plus de 500 millions de personnes bénéficient des récifs coral
 
 Dans le sud-ouest de Madagascar, la recherche a surtout porté sur la ressource : l'état des récifs, les pêcheries, la gestion.
 
-Les ménages restent moins bien connus. On sait peu de choses sur qui pratique la pêche. Leur vulnérabilité n'a été évaluée qu'à partir de scores d'experts sur quelques villages, ou par la seule capacité adaptative. Leur exposition au mercure n'a pratiquement pas été étudiée. Et ces trois dimensions ont été étudiées séparément, alors qu'elles concernent les mêmes ménages et la même mer.
+Les ménages restent moins bien connus. On sait peu de choses sur qui pratique la pêche. Leur vulnérabilité n'a été évaluée qu'à partir d'une étude dans quelques villages seulement. Leur exposition au mercure n'a pratiquement pas été étudiée. 
+Même si certaines parties de ces trois dimensions ont été étudiées, elles ont été étudiées séparément, alors qu'elles concernent les mêmes ménages et la même ressource.
 
 Que signifie, concrètement, dépendre de la mer ? Rendons-nous dans la baie de Ranobe, au lever du jour.
 ::::
@@ -205,7 +208,7 @@ Que signifie, concrètement, dépendre de la mer ? Rendons-nous dans la baie de 
 <div class="hook-body">
 <div class="kicker rise">Une journée dans la baie de Ranobe</div>
 
-<div class="step s-a rise d1"><p>Ce que rapporte la pêche est en partie <b>vendu</b>, en partie <b>mangé</b> le soir.</p><div class="duo"><span>un revenu</span><span class="plus">+</span><span>un repas</span></div></div>
+<div class="step s-a rise d1"><p>Ce que rapporte la pêche est en partie <b>vendu</b>, en partie <b>mangé</b> le soir.</p></div>
 
 <div class="step s-b frag f-wind"><p>Un jour de vent fort : <b>ni revenu, ni poisson</b>. Pour tenir, la famille…</p>
 <div class="coping"><div><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 30c6-1 10 2 14 2h8c2 0 2 3 0 3h-9" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><path d="M4 26h6v14H4z" fill="currentColor"/><path d="M10 37l8 3 20-8c2-1 1-4-1-3l-11 3" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><circle cx="33" cy="14" r="7" fill="none" stroke="currentColor" stroke-width="3"/></svg><span>emprunte</span></div><div><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 22 22 6h18v18L24 40z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><circle cx="32" cy="14" r="3" fill="currentColor"/></svg><span>vend un animal, un bien</span></div><div><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 24h36c0 9-8 15-18 15S6 33 6 24z" fill="none" stroke="currentColor" stroke-width="3"/><path d="M18 18c0-4 4-4 4-8M26 18c0-4 4-4 4-8" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><path d="M12 44h24" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg><span>réduit ses repas</span></div><div><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M14 34 30 18M26 14l8 8 6-6-8-8z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><path d="M8 40l6-6" stroke="currentColor" stroke-width="5" stroke-linecap="round"/></svg><span>change d'activité</span></div></div>
@@ -221,15 +224,15 @@ Que signifie, concrètement, dépendre de la mer ? Rendons-nous dans la baie de 
 
 ::::: notes
 :::: speech
-À Songeritelo, avant l'aube, un pêcheur pousse sa pirogue à l'eau. Ce qu'il rapporte sera en partie vendu, et en partie mangé le soir : la mer est à la fois un revenu et un repas.
+À Songeritelo, avant l'aube, un pêcheur pousse sa pirogue à l'eau. Ce qu'il rapporte sera en partie vendu, et en partie mangé.
 
-Mais certains jours, le vent est trop fort et la pirogue reste sur la plage : ni revenu, ni poisson. Pour tenir, la famille emprunte, vend un animal, réduit ses repas, ou se tourne vers une autre petite activité, quand elle le peut. Ce qu'elle subit, à quel point cela la touche, et ce dont elle dispose pour y faire face : c'est cela, sa vulnérabilité.
+Mais certains jours, le vent est trop fort et la pirogue reste sur la plage : ni revenu, ni poisson. Pour tenir : la famille emprunte, vend des animaux, réduit ses repas, ou se tourne vers une autre petite activité, quand elle le peut. Ce qu'elle subit, à quel point cela la touche, et ce dont elle dispose pour y faire face : c'est cela, sa vulnérabilité.
 
 D'où une première question : les ménages qui dépendent le plus de la mer sont-ils aussi les plus vulnérables ?
 
 Pour aider ces familles, on mise souvent sur la mer elle-même, par exemple avec les récifs artificiels installés dans la baie.
 
-Ces familles mangent du poisson depuis toujours. Mais personne n'avait mesuré ce que contient leur alimentation, poisson, riz, manioc ou brèdes. Or certains contaminants, comme le mercure, agissent lentement et sans signe visible, surtout chez l'enfant.
+Ces familles mangent du poisson depuis toujours. Mais personne n'avait mesuré ce que contient leur alimentation. Or certains contaminants, comme le mercure, agissent lentement et sans signe visible, surtout chez l'enfant.
 
 D'où une seconde question : cette alimentation les expose-t-elle au mercure au-delà des seuils jugés sûrs ?
 
@@ -274,11 +277,11 @@ Gardez votre intuition en tête : nous y reviendrons à la fin.
 :::: speech
 La baie de Ranobe se trouve au nord de Toliara, entre les fleuves Manombo et Fiherena. Elle abrite des récifs coralliens et des herbiers marins. Elle est devenue une aire protégée en 2015, gérée par Madagascar National Parks depuis 2025.
 
-Sur la côte vivent des communautés majoritairement Vezo, des pêcheurs, et Masikoro, historiquement agriculteurs, qui exploitent de plus en plus la mer. À une dizaine de kilomètres de la côte, deux villages du rétro-littoral vivent surtout de l'agriculture.
+Sur la côte vivent des communautés majoritairement Vezo et Masikoro qui exploitent de plus en plus la mer. À une dizaine de kilomètres de la côte, deux villages du rétro-littoral vivent surtout de l'agriculture.
 
-Ma thèse s'inscrit dans le projet ARMS Restore, qui restaure les récifs de la baie avec des structures empilées en calcaire, les ARMS : ce sont les points noirs sur la carte.
+Ma thèse s'inscrit dans le cadre du projet ARMS Restore, qui vise à restaurer les récifs coralliens de la baie de Ranobe à l'aide de structures artificielles en calcaire, appelées ARMS. Ces structures sont conçues pour recréer des habitats favorables à la colonisation par les organismes marins et contribuer ainsi à la restauration de la biodiversité récifale.
 
-Pour mesurer leurs effets sur les populations, nous avons conçu le protocole HIARA, « Health Impact of Artificial Reef Advancement ». Il suit une cohorte de ménages dans le temps, pour évaluer les effets sur la pêche, les moyens de subsistance et la santé.
+Pour mesurer leurs effets sur les populations, nous avons conçu le protocole d'étude HIARA, « Health Impact of Artificial Reef Advancement ». Il suit une cohorte de ménages dans le temps, pour évaluer les effets sur la pêche, les moyens de subsistance et la santé.
 ::::
 
 :::: bullets
@@ -318,7 +321,7 @@ Pour mesurer leurs effets sur les populations, nous avons conçu le protocole HI
 <i>Díez, 2009</i></div>
 </div>
 
-<div class="same frag"><span class="d3"></span><span class="d4"></span><span class="d5"></span>les mêmes ménages, la même zone de pêche : <b>revenus, aléas et alimentation</b></div>
+
 <div class="together frag">étudiés jusqu'ici <b>séparément</b> → examinés <b>ensemble</b> dans cette thèse</div>
 :::::
 
@@ -332,7 +335,9 @@ Ensuite, les aléas. Le climat est semi-aride, avec des pluies faibles, irrégul
 
 Enfin, la santé. Le poisson nourrit, mais il peut contenir des contaminants comme le mercure. À Madagascar, les données restent rares.
 
-Ces trois problèmes touchent les mêmes ménages : leurs revenus, leur exposition aux aléas et leur alimentation. Ils ont pourtant été étudiés séparément. Cette thèse propose de les examiner ensemble.
+Bien que ces trois problèmes touchent les communautés, ils ont été étudiés séparément. 
+
+Cette thèse, donc, propose de les examiner ensemble.
 ::::
 
 :::: bullets
@@ -347,149 +352,10 @@ Ces trois problèmes touchent les mêmes ménages : leurs revenus, leur expositi
 ::::::
 
 <!-- ##################################################################
-     DIAPO 07 · Sources et parcours du mercure
-     148 mots · ≈ 1 min 08 s
+     DIAPO 07 · Le cadre intégrateur
+     225 mots · ≈ 1 min 41 s
      ################################################################## -->
-:::::: {.slide .s-hg data-ch="1" data-sub="Problématique" data-title="Sources et parcours du mercure" data-sec="68"}
-::::: pad
-<div class="kicker rise">Contexte · le mercure</div>
-<h2 class="rise d1">Sources et parcours <span>du mercure</span></h2>
-
-<svg class="cycle rise d2" viewBox="0 0 1440 580" role="img" aria-label="Cycle du mercure : émission, transport atmosphérique, dépôt, méthylation dans les sédiments, bioamplification dans le réseau trophique, assiette">
-<defs>
-<linearGradient id="hgsea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cfe6ea"/><stop offset="1" stop-color="#a9d0d8"/></linearGradient>
-<marker id="hgarr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7d939b"/></marker>
-</defs>
-<rect x="0" y="300" width="1440" height="200" fill="url(#hgsea)"/>
-<path d="M0 300c40-6 80 6 120 0s80-6 120 0 80 6 120 0 80-6 120 0 80 6 120 0 80-6 120 0 80 6 120 0 80-6 120 0 80 6 120 0 80-6 120 0 80 6 120 0 80-6 120 0" fill="none" stroke="#7fb8c2" stroke-width="2"/>
-<rect x="0" y="500" width="1440" height="80" fill="#d9cdb8"/>
-<path d="M0 300h330l20-10V300z" fill="#e7dcc7"/>
-<rect x="0" y="240" width="340" height="62" fill="#e7dcc7"/>
-<rect x="1110" y="240" width="330" height="62" fill="#e7dcc7"/>
-<g class="st st1">
-<path d="M40 242 L95 150 L115 150 L170 242 Z" fill="#8d7f72"/><path d="M95 150l10-12 10 12z" style="fill:var(--c5)"/>
-<rect x="232" y="186" width="20" height="56" fill="#6f7f86"/><rect x="258" y="206" width="56" height="36" fill="#93a5ac"/>
-<circle class="hg0" r="6"><animateMotion dur="5s" repeatCount="indefinite" path="M105 140 C 140 80, 260 50, 420 40"/></circle>
-<circle class="hg0" r="6"><animateMotion dur="5s" begin="-1.6s" repeatCount="indefinite" path="M242 180 C 280 100, 360 60, 500 44"/></circle>
-<circle class="hg0" r="6"><animateMotion dur="5s" begin="-3.2s" repeatCount="indefinite" path="M105 140 C 160 70, 300 50, 460 36"/></circle>
-<text x="105" y="284" class="lbl" text-anchor="middle">naturelles</text>
-<text x="275" y="284" class="lbl" text-anchor="middle">humaines</text>
-<text x="350" y="176" class="lbl b">Sources humaines :</text>
-<text x="350" y="208" class="lbl s">orpaillage ≈ 38 %,</text>
-<text x="350" y="238" class="lbl s">charbon ≈ 21 %</text>
-</g>
-<g class="st st2 frag">
-<path d="M440 46 H 780" stroke="#9fb2b8" stroke-width="2" stroke-dasharray="6 8" fill="none" marker-end="url(#hgarr)"/>
-<circle class="hg0" r="6"><animateMotion dur="4s" repeatCount="indefinite" path="M440 46 H 840 C 870 60, 880 160, 880 300"/></circle>
-<circle class="hg2" r="6"><animateMotion dur="4s" begin="-1.3s" repeatCount="indefinite" path="M520 46 H 820 C 850 80, 850 180, 855 300"/></circle>
-<circle class="hg2" r="6"><animateMotion dur="4s" begin="-2.6s" repeatCount="indefinite" path="M600 46 H 900 C 920 90, 925 200, 925 300"/></circle>
-<text x="540" y="96" class="lbl b">Hg⁰ : métal liquide et volatil,</text>
-<text x="540" y="128" class="lbl">transporté dans l'atmosphère</text>
-<text x="945" y="230" class="lbl">dépôt (Hg²⁺)</text>
-<path transform="translate(40,28)" d="M800 176c-22 0-30-26-8-34 4-22 36-26 46-8 16-12 44-2 40 18 20 4 18 24 0 24z" fill="#dfe8ea" stroke="#9fb2b8" stroke-width="2"/><path d="M855 222 v60 M890 222 v60 M925 222 v60" stroke="#7fa7b2" stroke-width="3" stroke-linecap="round" stroke-dasharray="10 8"/>
-</g>
-<g class="st st3 frag">
-<circle cx="560" cy="532" r="7" class="bac"/><circle cx="600" cy="546" r="7" class="bac"/><circle cx="640" cy="530" r="7" class="bac"/>
-<path d="M610 520 C 640 460, 760 420, 890 402" style="stroke:var(--c5)" stroke-width="2.5" stroke-dasharray="6 7" fill="none" marker-end="url(#hgarr)"/><circle class="mehg" r="6"><animateMotion dur="3.5s" repeatCount="indefinite" path="M610 520 C 640 460, 760 420, 905 400"/></circle>
-<text x="40" y="530" class="lbl b">Bactéries des sédiments :</text>
-<text x="40" y="564" class="lbl">Hg²⁺ → méthylmercure (MeHg)</text>
-</g>
-<g class="st st4 frag">
-<g class="chain">
-<circle cx="910" cy="400" r="14" class="pl"/><circle cx="916" cy="398" r="4" class="mehg"/>
-<path d="M990 400c18-18 52-18 70 0-18 18-52 18-70 0zm70 0l16-12v24z" class="fish"/><circle cx="1015" cy="398" r="4" class="mehg"/><circle cx="1030" cy="404" r="4" class="mehg"/>
-<path d="M1110 390c30-34 104-34 134 0-30 34-104 34-134 0zm134 0l26-22v44z" class="fish big"/><circle cx="1140" cy="384" r="5" class="mehg"/><circle cx="1160" cy="396" r="5" class="mehg"/><circle cx="1180" cy="384" r="5" class="mehg"/><circle cx="1200" cy="396" r="5" class="mehg"/><circle cx="1220" cy="388" r="5" class="mehg"/>
-<path d="M928 400 H 980" stroke="#7d939b" stroke-width="3" marker-end="url(#hgarr)"/><path d="M1078 398 H 1104" stroke="#7d939b" stroke-width="3" marker-end="url(#hgarr)"/>
-</g>
-<text x="900" y="460" class="lbl b">plancton → petit poisson → prédateur</text>
-<text x="900" y="492" class="lbl">la concentration augmente à chaque niveau</text>
-<path d="M1260 350 C 1290 320, 1320 300, 1330 262" stroke="#7d939b" stroke-width="3" fill="none" marker-end="url(#hgarr)"/>
-<ellipse cx="1350" cy="236" rx="56" ry="14" fill="#fff" stroke="#7d939b" stroke-width="3"/><path d="M1320 230c10-12 40-12 50 0" fill="none" style="stroke:var(--c5)" stroke-width="4"/>
-<text x="1350" y="200" class="lbl b" text-anchor="middle">assiette</text>
-</g>
-<g class="st st5 frag">
-<path transform="translate(380,-14)" d="M800 176c-22 0-30-26-8-34 4-22 36-26 46-8 16-12 44-2 40 18 20 4 18 24 0 24z" fill="#dfe8ea" stroke="#9fb2b8" stroke-width="2"/>
-<path d="M1165 176 v26 M1195 176 v26 M1225 176 v26" stroke="#7fa7b2" stroke-width="3" stroke-linecap="round" stroke-dasharray="8 7"/>
-<circle class="hg2" r="6"><animateMotion dur="2.6s" repeatCount="indefinite" path="M1182 172 V 262"/></circle>
-<circle class="hg2" r="6"><animateMotion dur="2.6s" begin="-1.3s" repeatCount="indefinite" path="M1214 172 V 262"/></circle>
-<path d="M1140 240 v-34 M1140 226 l-12-12 M1140 218 l12-14 M1172 240 v-40 M1172 224 l-13-13 M1172 214 l13-15 M1204 240 v-32 M1204 226 l-12-10 M1204 218 l12-12 M1236 240 v-38 M1236 226 l-13-12 M1236 214 l13-14" stroke="#5f8f4e" stroke-width="4" stroke-linecap="round" fill="none"/>
-<path d="M1248 232 H 1286" stroke="#7d939b" stroke-width="3" marker-end="url(#hgarr)"/>
-<text x="1080" y="40" class="lbl b">Dépôt sur les sols :</text>
-<text x="1080" y="72" class="lbl">riz, manioc, brèdes…</text>
-</g>
-</svg>
-<div class="hgsrc rise d3">Sources : UNEP, 2019 ; Díez, 2009 ; Sunderland et Tumpney, 2013</div>
-:::::
-
-::::: notes
-:::: speech
-Pour la seconde question, il faut suivre le parcours du mercure.
-
-Il provient de sources naturelles, comme les volcans, et de sources humaines. La première source humaine est l'orpaillage artisanal, environ 38 % des émissions mondiales : le mercure sert à capter l'or, puis il est chauffé et part dans l'air. Vient ensuite la combustion du charbon, environ 21 %.
-
-Le mercure est volatil : il voyage dans l'atmosphère sur de longues distances, puis se dépose dans l'eau. Dans les sédiments, des bactéries le transforment en méthylmercure, sa forme la plus toxique.
-
-Le méthylmercure se concentre ensuite à chaque niveau du réseau trophique, du plancton aux grands prédateurs : c'est la bioamplification. C'est surtout par le poisson qu'il arrive dans l'assiette.
-
-Mais le mercure se dépose aussi sur les sols et passe dans les plantes. C'est pourquoi nous avons aussi analysé le riz, le manioc ou les brèdes.
-::::
-
-:::: bullets
-- Sources **naturelles** (volcans, roches) et **humaines** : orpaillage ≈ **38 %**, charbon ≈ **21 %** (UNEP, 2019)
-- **Orpaillage** = extraction artisanale de l'or ; mercure + minerai → amalgame chauffé → le mercure s'évapore (→)
-- **Hg⁰** : seul métal liquide, volatil → transport atmosphérique → dépôt (**Hg²⁺**) (→)
-- Bactéries des sédiments → **méthylmercure** (→)
-- **Bioamplification** : plancton → petit poisson → prédateur → **assiette** (→)
-- Aussi par les **sols** → plantes (riz, manioc, brèdes) : exposition = **toute l'alimentation** (Sunderland et Tumpney, 2013)
-::::
-:::::
-::::::
-
-<!-- ##################################################################
-     DIAPO 08 · Pourquoi le mercure ?
-     124 mots · ≈ 0 min 58 s
-     ################################################################## -->
-:::::: {.slide .s-why data-ch="1" data-sub="Problématique" data-title="Pourquoi le mercure ?" data-sec="58"}
-::::: pad
-<div class="kicker rise">Contexte · le mercure</div>
-<h2 class="rise d1">Pourquoi le mercure plutôt qu'un autre métal&nbsp;?</h2>
-
-<div class="why">
-<div class="wc frag"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 6 L42 40 H6 Z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><path d="M14 30h20M18 22h12" stroke="currentColor" stroke-width="3"/><circle cx="24" cy="14" r="2.5" fill="currentColor"/></svg><div><b>Il se bioamplifie</b><span>contrairement au cadmium, au plomb, au cuivre, au nickel et au zinc ; l'arsenic des produits de la mer est peu toxique</span><i>Lavoie et al., 2013 ; Cardwell et al., 2013 ; EFSA, 2012</i></div></div>
-<div class="wc frag"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="13" r="7" fill="none" stroke="currentColor" stroke-width="3"/><path d="M10 42c0-9 6-15 14-15s14 6 14 15" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg><div><b>Un enjeu de santé majeur</b><span>parmi les 10 substances les plus préoccupantes (OMS) ; neurotoxique pour le fœtus et le jeune enfant ; dans la baie, environ un habitant sur deux a moins de 18 ans</span><i>WHO, 2024 ; Chapitre 3</i></div></div>
-<div class="wc frag"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="10" y="6" width="28" height="36" rx="3" fill="none" stroke="currentColor" stroke-width="3"/><path d="M17 17h14M17 25h14M17 33h8" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg><div><b>Un cadre international</b><span>Convention de Minamata, ratifiée par Madagascar en 2015 ; l'orpaillage, qui utilise du mercure, est répandu dans le pays</span><i>Minamata Convention ; planetGOLD</i></div></div>
-<div class="wc frag"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="21" cy="21" r="12" fill="none" stroke="currentColor" stroke-width="3"/><path d="M30 30l10 10" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><path d="M16 21h10" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg><div><b>Aucune donnée dans la baie</b><span>ni sur les aliments, ni sur l'exposition des ménages : un état de référence, avant d'éventuels changements</span></div></div>
-</div>
-:::::
-
-::::: notes
-:::: speech
-Pourquoi le mercure, plutôt qu'un autre métal ? Pour quatre raisons.
-
-D'abord, c'est le métal qui se bioamplifie le plus nettement dans les réseaux trophiques aquatiques. Pour une population qui mange du poisson, c'est donc le métal dont l'exposition dépend le plus de cette consommation.
-
-Ensuite, c'est un enjeu de santé majeur : l'OMS le classe parmi les dix substances chimiques les plus préoccupantes. Le méthylmercure est neurotoxique, surtout pour le fœtus et le jeune enfant. Or, dans les villages côtiers, environ un habitant sur deux a moins de 18 ans.
-
-Troisièmement, Madagascar a ratifié en 2015 la Convention de Minamata, et l'orpaillage est répandu dans le pays.
-
-Enfin, aucune donnée n'existait dans la baie. Les mesurer aujourd'hui fournit aussi un état de référence.
-::::
-
-:::: bullets
-- Quatre raisons (→)
-- **Bioamplification** : Cd, Pb, Cu, Ni, Zn ne se bioamplifient pas ; arsenic marin peu toxique (→)
-- **Santé** : top 10 OMS ; neurotoxique (fœtus, jeune enfant) ; ~1 habitant sur 2 < 18 ans (→)
-- **Cadre international** : Minamata, ratifiée en 2015 ; orpaillage répandu (→)
-- **Aucune donnée** dans la baie → état de référence
-::::
-:::::
-::::::
-
-<!-- ##################################################################
-     DIAPO 09 · Le cadre intégrateur
-     131 mots · ≈ 1 min 01 s
-     ################################################################## -->
-:::::: {.slide .s-frame data-ch="1" data-sub="Cadre et objectifs" data-title="Le cadre intégrateur" data-sec="61"}
+:::::: {.slide .s-frame data-ch="1" data-sub="Cadre et objectifs" data-title="Le cadre intégrateur" data-sec="101"}
 <div class="kicker fk rise">Cadre de la thèse</div>
 <h2 class="fh rise d1">Le cadre intégrateur : <span>la mer, source de revenus et d'aliments</span></h2>
 <div class="fl l0 rise d2">
@@ -522,17 +388,17 @@ Enfin, aucune donnée n'existait dans la baie. Les mesurer aujourd'hui fournit a
 
 ::::: notes
 :::: speech
-Pour relier ces problèmes, la thèse s'appuie sur un cadre commun.
+Pour examiner ces trois problèmes ensemble, cette thèse s'appuie sur un cadre d'analyse commun.
 
-Au centre, la dépendance des ménages à la mer : le chapitre 3 identifie qui pratique la pêche. Cette dépendance s'exerce par deux voies.
+Au centre de ce cadre se trouve la dépendance des ménages à la mer. C'est pourquoi le chapitre 3 commence par identifier qui pratique la pêche, et pour quelles raisons.
 
-La première est celle des revenus, exposés aux aléas climatiques : le chapitre 4 mesure la vulnérabilité selon ses trois composantes, l'exposition, la sensibilité et la capacité adaptative.
+Cette dépendance agit ensuite sur les ménages par deux voies. D'un côté, la mer est une source de revenus. Or ces revenus sont exposés aux aléas climatiques : quand le vent empêche de sortir en mer, le revenu du jour disparaît. C'est cette première voie qu'étudie le chapitre 4, en mesurant la vulnérabilité des ménages à travers ses trois composantes : l'exposition, la sensibilité et la capacité adaptative.
 
-La seconde est celle des aliments, qui apportent des nutriments mais peuvent contenir du mercure : le chapitre 5 évalue ce risque.
+De l'autre côté, la mer est aussi une source d'aliments. Ces aliments apportent des nutriments essentiels, mais ils peuvent également contenir du mercure. Le chapitre 5 évalue donc ce risque sanitaire.
 
-Les deux voies sont liées : la santé fait partie de la sensibilité, et un problème de santé peut réduire la capacité de travail.
+Ces deux voies ne sont toutefois pas indépendantes. En effet, la santé fait partie de la sensibilité des ménages, et un problème de santé peut, à son tour, réduire leur capacité à travailler. De plus, les deux chapitres portent sur les mêmes villages, côtiers et rétro-littoraux, ce qui permet de les comparer.
 
-Enfin, le chapitre 6 met ces résultats en regard, et en tire des implications pour la gestion côtière et la santé publique.
+Enfin, le chapitre 6 rassemble ces résultats afin d'identifier où se concentrent les bénéfices et les risques, et d'en tirer des implications pour la gestion côtière et la santé publique.
 ::::
 
 :::: bullets
@@ -546,7 +412,7 @@ Enfin, le chapitre 6 met ces résultats en regard, et en tire des implications p
 ::::::
 
 <!-- ##################################################################
-     DIAPO 10 · Question centrale, objectifs et hypothèses
+     DIAPO 08 · Question centrale, objectifs et hypothèses
      149 mots · ≈ 1 min 09 s
      ################################################################## -->
 :::::: {.slide .s-obj data-ch="1" data-sub="Cadre et objectifs" data-title="Question centrale, objectifs et hypothèses" data-sec="69"}
@@ -588,7 +454,7 @@ La question centrale, qui relie les trois, est abordée de manière exploratoire
 ::::::
 
 <!-- ##################################################################
-     DIAPO 11 · Plan de la présentation
+     DIAPO 09 · Plan de la présentation
      95 mots · ≈ 0 min 46 s
      ################################################################## -->
 :::::: {.slide .s-plan data-ch="1" data-sub="Plan" data-title="Plan de la présentation" data-sec="46"}
@@ -641,7 +507,7 @@ Je terminerai par la discussion générale, puis la conclusion et les perspectiv
 ::::::
 
 <!-- ##################################################################
-     DIAPO 12 · Zone d'étude : 14 villages, trois groupes
+     DIAPO 10 · Zone d'étude : 14 villages, trois groupes
      134 mots · ≈ 1 min 02 s
      ################################################################## -->
 :::::: {.slide .s-zone data-ch="2" data-sub="Zone d'étude" data-title="Zone d'étude : 14 villages, trois groupes" data-sec="62"}
@@ -683,7 +549,7 @@ Nous avons retenu la coupure la plus nette, entre 68 % et 82 % : elle isole les 
 ::::::
 
 <!-- ##################################################################
-     DIAPO 13 · Dispositif 2022–2025
+     DIAPO 11 · Dispositif 2022–2025
      128 mots · ≈ 1 min 00 s
      ################################################################## -->
 :::::: {.slide .s-tl data-ch="2" data-sub="Dispositif" data-title="Dispositif 2022–2025" data-sec="60"}
@@ -724,7 +590,7 @@ Enfin, en août 2024, nous avons collecté 387 échantillons d'aliments, dont 25
 ::::::
 
 <!-- ##################################################################
-     DIAPO 14 · Éthique, restitution et ma contribution
+     DIAPO 12 · Éthique, restitution et ma contribution
      167 mots · ≈ 1 min 17 s
      ################################################################## -->
 :::::: {.slide .s-me data-ch="2" data-sub="Éthique et contribution" data-title="Éthique, restitution et ma contribution" data-sec="77"}
@@ -779,7 +645,7 @@ Le terrain a aussi posé des difficultés : un sentiment d'injustice chez certai
 ::::::
 
 <!-- ##################################################################
-     DIAPO 15 · Ch. 3 · Méthode : recensement et modèle mixte
+     DIAPO 13 · Ch. 3 · Méthode : recensement et modèle mixte
      109 mots · ≈ 0 min 52 s
      ################################################################## -->
 :::::: {.slide .s-m3 data-ch="3" data-sub="Méthode" data-title="Ch. 3 · Méthode : recensement et modèle mixte" data-sec="52"}
@@ -818,7 +684,7 @@ Est considérée comme pêcheur toute personne qui pratique la pêche en mer ou 
 ::::::
 
 <!-- ##################################################################
-     DIAPO 16 · Ch. 3 · Une population jeune, peu scolarisée
+     DIAPO 14 · Ch. 3 · Une population jeune, peu scolarisée
      81 mots · ≈ 0 min 40 s
      ################################################################## -->
 :::::: {.slide .s-pop3 data-ch="3" data-sub="Population et activités" data-title="Ch. 3 · Une population jeune, peu scolarisée" data-sec="40"}
@@ -865,7 +731,7 @@ Elle est aussi peu scolarisée : selon les villages, 22 à 44 % des personnes n'
 ::::::
 
 <!-- ##################################################################
-     DIAPO 17 · Ch. 3 · Les activités par village
+     DIAPO 15 · Ch. 3 · Les activités par village
      90 mots · ≈ 0 min 44 s
      ################################################################## -->
 :::::: {.slide .s-occ3 data-ch="3" data-sub="Population et activités" data-title="Ch. 3 · Les activités par village" data-sec="44"}
@@ -901,7 +767,7 @@ Enfin, les activités sont liées au genre : les hommes représentent 65 % des a
 ::::::
 
 <!-- ##################################################################
-     DIAPO 18 · Ch. 3 · Déterminants de la pêche
+     DIAPO 16 · Ch. 3 · Déterminants de la pêche
      152 mots · ≈ 1 min 10 s
      ################################################################## -->
 :::::: {.slide .s-or3 data-ch="3" data-sub="Déterminants" data-title="Ch. 3 · Déterminants de la pêche" data-sec="70"}
@@ -942,7 +808,7 @@ La première hypothèse est donc étayée : la pratique de la pêche est sociale
 ::::::
 
 <!-- ##################################################################
-     DIAPO 19 · Ch. 4 · Méthode : LVI-IPCC
+     DIAPO 17 · Ch. 4 · Méthode : LVI-IPCC
      146 mots · ≈ 1 min 08 s
      ################################################################## -->
 :::::: {.slide .s-m4 data-ch="4" data-sub="Méthode" data-title="Ch. 4 · Méthode : LVI-IPCC" data-sec="68"}
@@ -992,7 +858,7 @@ L'indice combine les trois facteurs et varie de moins 1 à plus 1. Les trois gro
 ::::::
 
 <!-- ##################################################################
-     DIAPO 20 · Ch. 4 · Les sept composantes
+     DIAPO 18 · Ch. 4 · Les sept composantes
      115 mots · ≈ 0 min 54 s
      ################################################################## -->
 :::::: {.slide .s-cp4 data-ch="4" data-sub="Composantes" data-title="Ch. 4 · Les sept composantes" data-sec="54"}
@@ -1025,7 +891,7 @@ Les stratégies de subsistance montrent un effet global, mais aucune paire de gr
 ::::::
 
 <!-- ##################################################################
-     DIAPO 21 · Ch. 4 · Facteurs du GIEC et LVI-IPCC
+     DIAPO 19 · Ch. 4 · Facteurs du GIEC et LVI-IPCC
      117 mots · ≈ 0 min 55 s
      ################################################################## -->
 :::::: {.slide .s-ip4 data-ch="4" data-sub="Facteurs du GIEC" data-title="Ch. 4 · Facteurs du GIEC et LVI-IPCC" data-sec="55"}
@@ -1061,7 +927,7 @@ L'hypothèse H2 n'est donc pas étayée. Avec 14 villages, ce résultat ne démo
 ::::::
 
 <!-- ##################################################################
-     DIAPO 22 · Ch. 4 · Le calendrier de l'exposition
+     DIAPO 20 · Ch. 4 · Le calendrier de l'exposition
      118 mots · ≈ 0 min 56 s
      ################################################################## -->
 :::::: {.slide .s-ex4 data-ch="4" data-sub="Saisons" data-title="Ch. 4 · Le calendrier de l'exposition" data-sec="56"}
@@ -1093,7 +959,7 @@ Pourtant, l'aléa est semblable : le vent fort est signalé presque partout, et 
 ::::::
 
 <!-- ##################################################################
-     DIAPO 23 · Ch. 4 · Scénarios de mesure (interactif)
+     DIAPO 21 · Ch. 4 · Scénarios de mesure (interactif)
      117 mots · ≈ 0 min 55 s
      ################################################################## -->
 :::::: {.slide .s-sc4 data-ch="4" data-sub="Scénarios" data-title="Ch. 4 · Scénarios de mesure (interactif)" data-sec="55"}
@@ -1134,7 +1000,7 @@ D'où deux enseignements : mesurer l'exposition sur un cycle saisonnier complet,
 ::::::
 
 <!-- ##################################################################
-     DIAPO 24 · Ch. 5 · Méthode : de l'aliment à l'indice de danger
+     DIAPO 22 · Ch. 5 · Méthode : de l'aliment à l'indice de danger
      164 mots · ≈ 1 min 15 s
      ################################################################## -->
 :::::: {.slide .s-m5 data-ch="5" data-sub="Méthode" data-title="Ch. 5 · Méthode : de l'aliment à l'indice de danger" data-sec="75"}
@@ -1171,7 +1037,7 @@ Nous obtenons l'apport journalier estimé, puis le comparons aux doses hebdomada
 ::::::
 
 <!-- ##################################################################
-     DIAPO 25 · Ch. 5 · Un gradient du champ à la mer
+     DIAPO 23 · Ch. 5 · Un gradient du champ à la mer
      107 mots · ≈ 0 min 51 s
      ################################################################## -->
 :::::: {.slide .s-hg5 data-ch="5" data-sub="Concentrations" data-title="Ch. 5 · Un gradient du champ à la mer" data-sec="51"}
@@ -1205,7 +1071,7 @@ On note aussi que les poissons herbivores du récif sont moins concentrés que c
 ::::::
 
 <!-- ##################################################################
-     DIAPO 26 · Ch. 5 · Ce que mangent les ménages
+     DIAPO 24 · Ch. 5 · Ce que mangent les ménages
      92 mots · ≈ 0 min 44 s
      ################################################################## -->
 :::::: {.slide .s-in5 data-ch="5" data-sub="Consommation" data-title="Ch. 5 · Ce que mangent les ménages" data-sec="44"}
@@ -1241,7 +1107,7 @@ Enfin, 77 % de la masse consommée est couverte par nos mesures. Les aliments no
 ::::::
 
 <!-- ##################################################################
-     DIAPO 27 · Ch. 5 · Exposition et risque par village
+     DIAPO 25 · Ch. 5 · Exposition et risque par village
      111 mots · ≈ 0 min 53 s
      ################################################################## -->
 :::::: {.slide .s-hi5 data-ch="5" data-sub="Risque" data-title="Ch. 5 · Exposition et risque par village" data-sec="53"}
@@ -1274,7 +1140,7 @@ En bas, la part des ménages au-dessus du seuil : 23 ménages, soit 4,9 %, tous 
 ::::::
 
 <!-- ##################################################################
-     DIAPO 28 · Ch. 5 · Scénario : avec ou sans Scombridae (interactif)
+     DIAPO 26 · Ch. 5 · Scénario : avec ou sans Scombridae (interactif)
      96 mots · ≈ 0 min 46 s
      ################################################################## -->
 :::::: {.slide .s-sc5 data-ch="5" data-sub="Risque" data-title="Ch. 5 · Scénario : avec ou sans Scombridae (interactif)" data-sec="46"}
@@ -1312,7 +1178,7 @@ Sans les produits de la mer, aucun ménage ne dépasse le seuil.
 ::::::
 
 <!-- ##################################################################
-     DIAPO 29 · Ch. 5 · Un risque ciblé, un aliment essentiel
+     DIAPO 27 · Ch. 5 · Un risque ciblé, un aliment essentiel
      144 mots · ≈ 1 min 07 s
      ################################################################## -->
 :::::: {.slide .s-ms5 data-ch="5" data-sub="Message" data-title="Ch. 5 · Un risque ciblé, un aliment essentiel" data-sec="67"}
@@ -1355,7 +1221,7 @@ Limite importante : les formes chimiques du mercure n'ont pas été mesurées, e
 ::::::
 
 <!-- ##################################################################
-     DIAPO 30 · Ch. 6 · Réponse à la question centrale
+     DIAPO 28 · Ch. 6 · Réponse à la question centrale
      125 mots · ≈ 0 min 59 s
      ################################################################## -->
 :::::: {.slide .s-ans6 data-ch="6" data-sub="Synthèse" data-title="Ch. 6 · Réponse à la question centrale" data-sec="59"}
@@ -1399,7 +1265,7 @@ D'où notre réponse : la vulnérabilité dépend moins de l'intensité du lien 
 ::::::
 
 <!-- ##################################################################
-     DIAPO 31 · Ch. 6 · La nature du lien à la mer
+     DIAPO 29 · Ch. 6 · La nature du lien à la mer
      164 mots · ≈ 1 min 15 s
      ################################################################## -->
 :::::: {.slide .s-nat6 data-ch="6" data-sub="Nature du lien" data-title="Ch. 6 · La nature du lien à la mer" data-sec="75"}
@@ -1436,7 +1302,7 @@ Les bénéfices et les risques de la mer ne se superposent pas : c'est pour cela
 ::::::
 
 <!-- ##################################################################
-     DIAPO 32 · Ch. 6 · Apports conceptuels
+     DIAPO 30 · Ch. 6 · Apports conceptuels
      69 mots · ≈ 0 min 35 s
      ################################################################## -->
 :::::: {.slide .s-app6 data-ch="6" data-sub="Apports" data-title="Ch. 6 · Apports conceptuels" data-sec="35"}
@@ -1474,7 +1340,7 @@ Plus largement, les liens à la mer, revenus, nutriments et exposition, ne varie
 ::::::
 
 <!-- ##################################################################
-     DIAPO 33 · Ch. 6 · Le projet Vara Mada
+     DIAPO 31 · Ch. 6 · Le projet Vara Mada
      137 mots · ≈ 1 min 04 s
      ################################################################## -->
 :::::: {.slide .s-vm6 data-ch="6" data-sub="Vara Mada" data-title="Ch. 6 · Le projet Vara Mada" data-sec="64"}
@@ -1517,7 +1383,7 @@ L'apport de la thèse est concret : les concentrations, la consommation et la vu
 ::::::
 
 <!-- ##################################################################
-     DIAPO 34 · Ch. 6 · Robustesse et limites
+     DIAPO 32 · Ch. 6 · Robustesse et limites
      170 mots · ≈ 1 min 18 s
      ################################################################## -->
 :::::: {.slide .s-lim6 data-ch="6" data-sub="Limites" data-title="Ch. 6 · Robustesse et limites" data-sec="78"}
@@ -1553,7 +1419,7 @@ Ce qui est solide : la variation entre villages, le profil du rétro-littoral, l
 ::::::
 
 <!-- ##################################################################
-     DIAPO 35 · Ch. 6 · Recommandations
+     DIAPO 33 · Ch. 6 · Recommandations
      160 mots · ≈ 1 min 14 s
      ################################################################## -->
 :::::: {.slide .s-rec6 data-ch="6" data-sub="Recommandations" data-title="Ch. 6 · Recommandations" data-sec="74"}
@@ -1601,7 +1467,7 @@ L'échelle d'action dépend de la dimension visée : le village pour l'expositio
 ::::::
 
 <!-- ##################################################################
-     DIAPO 36 · Ch. 6 · Conclusion
+     DIAPO 34 · Ch. 6 · Conclusion
      130 mots · ≈ 1 min 01 s
      ################################################################## -->
 :::::: {.slide .s-con6 data-ch="6" data-sub="Conclusion" data-title="Ch. 6 · Conclusion" data-sec="61"}
@@ -1638,7 +1504,7 @@ Préserver les écosystèmes marins tout en soutenant les communautés suppose d
 ::::::
 
 <!-- ##################################################################
-     DIAPO 37 · Ch. 6 · Perspectives
+     DIAPO 35 · Ch. 6 · Perspectives
      117 mots · ≈ 0 min 55 s
      ################################################################## -->
 :::::: {.slide .s-per6 data-ch="6" data-sub="Perspectives" data-title="Ch. 6 · Perspectives" data-sec="55"}
@@ -1677,7 +1543,7 @@ Cela suppose un partage des données, des capacités d'analyse à Madagascar et 
 ::::::
 
 <!-- ##################################################################
-     DIAPO 38 · Remerciements · Misaotra
+     DIAPO 36 · Remerciements · Misaotra
      91 mots · ≈ 0 min 44 s
      ################################################################## -->
 :::::: {.slide .s-end data-ch="6" data-sub="Remerciements" data-title="Remerciements · Misaotra" data-sec="44"}
