@@ -36,9 +36,17 @@ retirer_notes <- function(html) {
 
 # masque les boutons et désactive les touches N (notes) et G (guide)
 ajout <- paste0(
-  '<style>#b-notes,#b-guide,#notes{display:none!important}</style>',
-  '<script>document.addEventListener("keydown",function(e){',
-  'if(["n","N","g","G"].indexOf(e.key)>=0){e.stopImmediatePropagation();e.preventDefault();}},true);</script>'
+  '<style>#b-notes,#b-guide,#notes,#b-timer,#clock,#b-pres{display:none!important}</style>',
+  '<script>if(location.hash==="#presenter")location.replace(location.pathname);',
+  'document.addEventListener("keydown",function(e){',
+  'if(["n","N","g","G","t","T","s","S","b","B"].indexOf(e.key)>=0){e.stopImmediatePropagation();e.preventDefault();}},true);</script>'
+)
+
+# aide (touche ?) : retirer les raccourcis désactivés (motifs en ASCII)
+aide <- c(
+  '<div><kbd>N</kbd>notes orateur[^\n]*?</div>' = '',
+  '<div><kbd>T</kbd>chrono[^<]*' = '<div>',
+  '<div><kbd>G</kbd>guide de l[^\n]*?</div>' = ''
 )
 
 publier <- function(source, cible) {
@@ -47,6 +55,7 @@ publier <- function(source, cible) {
   avant <- lengths(regmatches(html, gregexpr('<div class="notes">', html, fixed = TRUE, useBytes = TRUE)))
   html <- retirer_notes(html)
   html <- sub("</head>", paste0(ajout, "</head>"), html, fixed = TRUE, useBytes = TRUE)
+  for (a in names(aide)) html <- gsub(a, aide[[a]], html, perl = TRUE, useBytes = TRUE)
   writeLines(html, cible, useBytes = TRUE)
   message(cible, " : ", avant, " blocs de notes retirés")
 }
